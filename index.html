@@ -294,9 +294,10 @@
         state.guildRosters = guildData.rosters || guildData;
         populateGuildDropdown();
       }
-      if (packsData) {
+if (packsData) {
         const list = Array.isArray(packsData) ? packsData : packsData.packs;
-        const updatedAt = !Array.isArray(packsData) ? packsData.updatedAt : null;
+        const times = [guildData?.updatedAt, !Array.isArray(packsData) ? packsData.updatedAt : null].filter(Boolean).sort();
+        const updatedAt = times.length ? times[times.length - 1] : null;
         if (Array.isArray(list) && list.length > 0) {
           state.activeBundles = list;
           const timeLabel = updatedAt ? new Date(updatedAt).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "Recently";
