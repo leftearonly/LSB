@@ -20,8 +20,12 @@ GUILD_ROSTERS_FILE = DATA_DIR / "guild_rosters.json"
 ACTIVE_STORE_FILE = DATA_DIR / "active_store.json"
 
 GAMEDATA_BASE = "https://raw.githubusercontent.com/swgoh-utils/gamedata/main"
+LIVE_PROXY_INTERVAL_S = 24 * 3600
+
 CF_MARKERS = ("Just a moment...", "cf-browser-verification", "Attention Required!", "Verify you are human", "Sorry, you have been blocked")
 NON_UNIT_PACK_RE = re.compile(r"\b(?:crystals?|datacron|kyrotech|ability\s+mat|signal|relic\s+(?:ascension|amplifier)|gyrda|calendar|salvage|credit|energy|mod\s+bundle|omega|zeta|omicron|hyperdrive)\b", re.I)
+ROMAN_MAP = {"i": "1", "ii": "2", "iii": "3", "iv": "4", "v": "5"}
+FILLER_TOKENS = {"lightspeed", "bundle", "pack", "lsb", "lst", "web", "pc", "the", "of", "and"}
 
 DEFAULT_STORE_CATALOG = [
     {"key": "lots_ii", "name": "Lord of the Sith LSB II", "substr": ["lordofthesith"], "any": ["ii", "2"], "none": ["iii", "3"], "unitAll": ["ARCTROOPER501ST", "YWINGCLONEWARS"], "priceUsd": 24.99, "status": "ACTIVE", "tag": "50% OFF", "url": "https://swgoh.gg/packs/lord_of_the_sith_lsb_ii/"},
@@ -78,8 +82,11 @@ def norm_alnum(text: str) -> str:
 
 def tokenize(text: str) -> set[str]:
     s = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode("ascii").lower()
-    s = re.sub(r"\blsb\b", "lightspeed bundle", s)
     return set(re.findall(r"[a-z0-9]+", s))
+
+
+def match_tokens(text: str) -> set[str]:
+    return {ROMAN_MAP.get(t, t) for t in tokenize(text) if t not in FILLER_TOKENS}
 
 
 def fetch_gamedata_json(session: cffi_requests.Session, filename: str):
@@ -197,22 +204,25 @@ def resolve_bundle_text(entry: dict, loc: dict[str, str]) -> tuple[str, str]:
     return (title or smart_title(bid)), desc[:180]
 
 
-def fetch_live_store_via_proxy(session: cffi_requests.Session) -> list[dict]:
+def fetch_live_store_via_proxy(session: cffi_requests.Session) -> tuple[list[dict], bool]:
     proxy_url = os.environ.get("PACKS_PROXY_URL", "").strip()
     if not proxy_url:
-        return []
+        return [], False
+
     target = "https://swgoh.gg/packs/"
     try:
         if "{url}" in proxy_url:
-            resp = session.get(proxy_url.replace("{url}", quote_plus(target)), timeout=30)
+            resp = session.get(proxy_url.replace("{url}", quote_plus(target)), timeout=45)
         elif proxy_url.endswith(("=", "url=", "?u=")):
-            resp = session.get(f"{proxy_url}{quote_plus(target)}", timeout=30)
+            resp = session.get(f"{proxy_url}{quote_plus(target)}", timeout=45)
         else:
-            resp = session.get(target, proxies={"http": proxy_url, "https": proxy_url}, timeout=30)
+            resp = session.get(target, proxies={"http": proxy_url, "https": proxy_url}, timeout=45)
         if resp.status_code != 200 or is_blocked(resp.text):
-            return []
-    except Exception:
-        return []
+            print(f"[proxy] Failed /packs/ status={resp.status_code} blocked={is_blocked(resp.text)}")
+            return [], False
+    except Exception as exc:
+        print(f"[proxy] Request error: {exc}")
+        return [], False
 
     soup = BeautifulSoup(resp.text, "html.parser")
     root = soup.select_one("main") or soup
@@ -244,16 +254,17 @@ def fetch_live_store_via_proxy(session: cffi_requests.Session) -> list[dict]:
             continue
         status = "UPCOMING" if re.search(r"\bstarts in\b", text, re.I) else ("PERMANENT" if re.search(r"\b(?:new players|choose your path)\b", text, re.I) else "ACTIVE")
         tag_m = re.search(r"(\d+%\s*OFF)", text, re.I)
-        live_items[slug] = {"key": slug, "name": title or smart_title(slug), "tokens": tokenize(f"{slug} {title}"), "priceUsd": float(pm.group(1)), "status": status, "tag": tag_m.group(1).upper() if tag_m else None, "url": href if href.startswith("http") else f"https://swgoh.gg{'' if href.startswith('/') else '/'}{href}"}
-    return list(live_items.values())
+        live_items[slug] = {"key": slug, "name": title or smart_title(slug), "tokens": match_tokens(f"{slug} {title}"), "priceUsd": float(pm.group(1)), "status": status, "tag": tag_m.group(1).upper() if tag_m else None, "url": href if href.startswith("http") else f"https://swgoh.gg{'' if href.startswith('/') else '/'}{href}"}
+    print(f"[proxy] Parsed {len(live_items)} live priced packs from swgoh.gg/packs/.")
+    return list(live_items.values()), bool(live_items)
 
 
 def match_live_pack(bid: str, title: str, live_packs: list[dict]) -> dict | None:
-    b_tokens = tokenize(f"{bid} {title}")
-    b_num = {t for t in b_tokens if t in ("i", "ii", "iii", "iv", "v", "1", "2", "3", "4", "5")}
+    b_tokens = match_tokens(f"{bid} {title}")
+    b_num = {t for t in b_tokens if t in ("1", "2", "3", "4", "5")}
     best_score, best = 0.0, None
     for lp in live_packs:
-        l_num = {t for t in lp["tokens"] if t in ("i", "ii", "iii", "iv", "v", "1", "2", "3", "4", "5")}
+        l_num = {t for t in lp["tokens"] if t in ("1", "2", "3", "4", "5")}
         if b_num and l_num and b_num != l_num:
             continue
         overlap = len(b_tokens & lp["tokens"])
@@ -280,13 +291,35 @@ def match_default_rule(bid: str, title: str, unit_ids: set[str], overrides: dict
 
 
 def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str], units_by_id: dict[str, dict]) -> None:
+    old_doc = json.loads(PACKS_FILE.read_text(encoding="utf-8")) if PACKS_FILE.exists() else {}
+    old_packs = old_doc.get("packs") if isinstance(old_doc, dict) else None
+    live_checked_at = old_doc.get("liveCheckedAt") if isinstance(old_doc, dict) else None
+
+    proxy_due = True
+    if live_checked_at:
+        try:
+            age_s = (datetime.now(timezone.utc) - datetime.fromisoformat(live_checked_at)).total_seconds()
+            proxy_due = age_s >= LIVE_PROXY_INTERVAL_S
+        except Exception:
+            proxy_due = True
+
+    live_packs, proxy_ok = ([], False)
+    if proxy_due:
+        live_packs, proxy_ok = fetch_live_store_via_proxy(session)
+    else:
+        print("[proxy] Live pack check within 24h cooldown; skipping proxy.")
+
+    # Reuse previously matched live prices during cooldown window
+    prev_priced_by_id = {}
+    if not proxy_ok and isinstance(old_packs, list):
+        prev_priced_by_id = {p["id"]: p for p in old_packs if isinstance(p, dict) and p.get("priceUsd")}
+
     upgrade_payload = fetch_gamedata_json(session, "unitUpgrade.json")
     upgrade_items = (upgrade_payload.get("data", upgrade_payload) if isinstance(upgrade_payload, dict) else upgrade_payload) or []
     upgrade_defs = {u["id"]: u for u in upgrade_items if isinstance(u, dict) and u.get("id")}
 
     gb_payload = fetch_gamedata_json(session, "galacticBundle.json")
     gb_items = (gb_payload.get("data", gb_payload) if isinstance(gb_payload, dict) else gb_payload) or []
-    live_packs = fetch_live_store_via_proxy(session)
 
     overrides: dict[str, dict] = {}
     if ACTIVE_STORE_FILE.exists():
@@ -316,7 +349,12 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
         max_relic = max((u["targetRelic"] or 0 for u in unit_list), default=0)
         clean_summary = desc if (desc and "Units included in the Lightspeed Bundle" not in desc) else f"{len(unit_list)} unit{'s' if len(unit_list) != 1 else ''}" + (f" up to Relic {max_relic}" if max_relic > 0 else "")
 
-        store_meta = overrides.get(bid.lower()) or (match_live_pack(bid, title, live_packs) if live_packs else None) or match_default_rule(bid, title, unit_ids, overrides)
+        store_meta = (
+            overrides.get(bid.lower())
+            or (match_live_pack(bid, title, live_packs) if proxy_ok else None)
+            or prev_priced_by_id.get(bid.lower())
+            or match_default_rule(bid, title, unit_ids, overrides)
+        )
         if store_meta and store_meta.get("key"):
             if store_meta["key"] in seen_rule_keys:
                 continue
@@ -327,25 +365,28 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
             "name": (store_meta or {}).get("name") or title,
             "priceUsd": (store_meta or {}).get("priceUsd"),
             "status": (store_meta or {}).get("status", "CATALOG"),
-            "discountTag": (store_meta or {}).get("tag"),
+            "discountTag": (store_meta or {}).get("tag") or (store_meta or {}).get("discountTag"),
             "summary": clean_summary,
             "url": (store_meta or {}).get("url") or "https://swgoh.gg/packs/",
             "units": unit_list,
         })
 
-    if packs:
-        old_packs = json.loads(PACKS_FILE.read_text(encoding="utf-8")).get("packs") if PACKS_FILE.exists() else None
-        if old_packs != packs:
-            PACKS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2), encoding="utf-8")
-            print(f"[packs] Updated {len(packs)} bundles ({sum(1 for p in packs if p['priceUsd'])} priced) in {PACKS_FILE}.")
-        else:
-            print("[packs] Unchanged; skipped write.")
+    if packs and (old_packs != packs or proxy_ok):
+        now_iso = datetime.now(timezone.utc).isoformat()
+        PACKS_FILE.write_text(
+            json.dumps({"updatedAt": now_iso, "liveCheckedAt": now_iso if proxy_ok else live_checked_at, "packs": packs}, indent=2),
+            encoding="utf-8",
+        )
+        print(f"[packs] Updated {len(packs)} bundles ({sum(1 for p in packs if p['priceUsd'])} priced) in {PACKS_FILE}.")
+    else:
+        print("[packs] Unchanged; skipped write.")
 
 
 def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
     guild_id = os.environ.get("SWGOH_GUILD_ID", "").strip()
     comlink_url = os.environ.get("COMLINK_URL", "http://localhost:3000").strip()
     if not guild_id:
+        print("[guild] SWGOH_GUILD_ID is empty; skipping guild sync.")
         return
 
     from swgoh_comlink import SwgohComlink
