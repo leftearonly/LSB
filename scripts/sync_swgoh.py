@@ -209,14 +209,26 @@ def fetch_live_store_via_proxy(session: cffi_requests.Session) -> tuple[list[dic
     if not proxy_url:
         return [], False
 
+    if "zenrows.com" in proxy_url:
+        extras = []
+        if "js_render=" not in proxy_url:
+            extras.append("js_render=true")
+        if "premium_proxy=" not in proxy_url:
+            extras.append("premium_proxy=true")
+        if "wait=" not in proxy_url:
+            extras.append("wait=4000")
+        if extras:
+            joiner = "&" + "&".join(extras)
+            proxy_url = proxy_url.replace("&url=", f"{joiner}&url=") if "&url=" in proxy_url else f"{proxy_url}{joiner}"
+
     target = "https://swgoh.gg/packs/"
     try:
         if "{url}" in proxy_url:
-            resp = session.get(proxy_url.replace("{url}", quote_plus(target)), timeout=45)
+            resp = session.get(proxy_url.replace("{url}", quote_plus(target)), timeout=60)
         elif proxy_url.endswith(("=", "url=", "?u=")):
-            resp = session.get(f"{proxy_url}{quote_plus(target)}", timeout=45)
+            resp = session.get(f"{proxy_url}{quote_plus(target)}", timeout=60)
         else:
-            resp = session.get(target, proxies={"http": proxy_url, "https": proxy_url}, timeout=45)
+            resp = session.get(target, proxies={"http": proxy_url, "https": proxy_url}, timeout=60)
         if resp.status_code != 200 or is_blocked(resp.text):
             print(f"[proxy] Failed /packs/ status={resp.status_code} blocked={is_blocked(resp.text)}")
             return [], False
@@ -230,14 +242,14 @@ def fetch_live_store_via_proxy(session: cffi_requests.Session) -> tuple[list[dic
     for a in root.select('a[href*="/packs/"]'):
         href = a.get("href") or ""
         m = re.search(r"/packs/([a-z0-9_-]+)/?", href, re.I)
-        if not m or m.group(1).lower() in ("all", "lightspeed"):
+        if not m or m.group(1).lower() in ("all", "lightspeed", "past"):
             continue
         slug = m.group(1).lower()
         container = a
         for parent in a.parents:
             if parent.name in ("body", "html", "main"):
                 break
-            links = {xm.group(1).lower() for x in parent.select('a[href*="/packs/"]') if (xm := re.search(r"/packs/([a-z0-9_-]+)/?", x.get("href") or "", re.I)) and xm.group(1).lower() not in ("all", "lightspeed")}
+            links = {xm.group(1).lower() for x in parent.select('a[href*="/packs/"]') if (xm := re.search(r"/packs/([a-z0-9_-]+)/?", x.get("href") or "", re.I)) and xm.group(1).lower() not in ("all", "lightspeed", "past")}
             if len(links) > 1:
                 break
             container = parent
@@ -256,10 +268,9 @@ def fetch_live_store_via_proxy(session: cffi_requests.Session) -> tuple[list[dic
         tag_m = re.search(r"(\d+%\s*OFF)", text, re.I)
         live_items[slug] = {"key": slug, "name": title or smart_title(slug), "tokens": match_tokens(f"{slug} {title}"), "priceUsd": float(pm.group(1)), "status": status, "tag": tag_m.group(1).upper() if tag_m else None, "url": href if href.startswith("http") else f"https://swgoh.gg{'' if href.startswith('/') else '/'}{href}"}
     if not live_items:
-        all_hrefs = [a.get("href") for a in soup.select('a[href*="/packs/"]')]
-        dollar_snippets = re.findall(r".{0,45}\$\d+\.\d{2}.{0,45}", resp.text, re.S)[:4]
-        script_hits = [len(s.string or "") for s in soup.select("script") if s.string and ("lightspeed" in s.string.lower() or "24.99" in s.string)]
-        print(f"[proxy] debug all_hrefs={all_hrefs[:8]} dollars={dollar_snippets} script_hits={script_hits}")
+        scripts = [s.string.strip()[:500] for s in soup.select("script") if s.string and ("lightspeed" in s.string.lower() or "24.99" in s.string)]
+        main_txt = " ".join(root.get_text(" ", strip=True).split())[:400]
+        print(f"[proxy] debug main='{main_txt}' scripts={scripts}")
     print(f"[proxy] Parsed {len(live_items)} live priced packs from swgoh.gg/packs/.")
     return list(live_items.values()), bool(live_items)
 
