@@ -266,7 +266,7 @@ def match_default_rule(bid: str, title: str, unit_ids: set[str], overrides: dict
     norm_text = norm_alnum(f"{bid} {title}")
     tokens = tokenize(f"{bid} {title}")
     for rule in DEFAULT_STORE_CATALOG:
-        if any(n in norm_text for n in rule["none"]):
+        if any((n in tokens if len(n) <= 3 else n in norm_text) for n in rule["none"]):
             continue
         unit_match = bool(rule["unitAll"]) and all(u in unit_ids for u in rule["unitAll"]) and (not rule.get("singleUnit") or len(unit_ids) == 1)
         text_match = all(s in norm_text for s in rule["substr"]) and (not rule["any"] or any(a in tokens for a in rule["any"]))
