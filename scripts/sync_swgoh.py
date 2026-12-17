@@ -255,12 +255,11 @@ def fetch_live_store_via_proxy(session: cffi_requests.Session) -> tuple[list[dic
         status = "UPCOMING" if re.search(r"\bstarts in\b", text, re.I) else ("PERMANENT" if re.search(r"\b(?:new players|choose your path)\b", text, re.I) else "ACTIVE")
         tag_m = re.search(r"(\d+%\s*OFF)", text, re.I)
         live_items[slug] = {"key": slug, "name": title or smart_title(slug), "tokens": match_tokens(f"{slug} {title}"), "priceUsd": float(pm.group(1)), "status": status, "tag": tag_m.group(1).upper() if tag_m else None, "url": href if href.startswith("http") else f"https://swgoh.gg{'' if href.startswith('/') else '/'}{href}"}
-    if not live_items:
-        title_txt = soup.title.get_text(strip=True) if soup.title else "N/A"
-        pack_links = root.select('a[href*="/packs/"]')
-        sample_txt = [" ".join(x.get_text(" ", strip=True).split())[:80] for x in pack_links[:5]]
-        print(f"[proxy] debug len={len(resp.text)} title='{title_txt}' links={len(pack_links)} sample={sample_txt}")
-    print(f"[proxy] Parsed {len(live_items)} live priced packs from swgoh.gg/packs/.")
+if not live_items:
+        all_hrefs = [a.get("href") for a in soup.select('a[href*="/packs/"]')]
+        dollar_snippets = re.findall(r".{0,45}\$\d+\.\d{2}.{0,45}", resp.text, re.S)[:4]
+        script_hits = [len(s.string or "") for s in soup.select("script") if s.string and ("lightspeed" in s.string.lower() or "24.99" in s.string)]
+        print(f"[proxy] debug all_hrefs={all_hrefs[:8]} dollars={dollar_snippets} script_hits={script_hits}")
     return list(live_items.values()), bool(live_items)
 
 
