@@ -125,7 +125,7 @@
           <span class="era-pill">Era of Rogue One</span>
         </div>
         <h1>Lightspeed &amp; Pack Value Checker</h1>
-        <p class="subtitle">Ranked lowest cost per upgrade first &bull; Live guild roster comparison</p>
+        <p class="subtitle">In Store bundles first, ranked lowest cost per upgrade &bull; Live guild roster comparison</p>
       </div>
       <div class="header-controls">
         <select id="currencySelect" aria-label="Currency">
@@ -190,7 +190,7 @@
       KRW: { symbol: "₩", decimals: 0, tiers: { 9.99: 14000, 14.99: 21000, 19.99: 29000, 24.99: 36000, 29.99: 44000, 34.99: 51000, 49.99: 74000 }, rate: 1450 }
     };
 
-    const CACHE_KEYS = { currency: "pe_swgoh_currency", allyCode: "pe_swgoh_ally", rosterPrefix: "pe_swgoh_roster_" };
+    const CACHE_KEYS = { currency: "pe_swgoh_currency", rosterPrefix: "pe_swgoh_roster_" };
     const ROSTER_CACHE_TTL_MS = 15 * 60 * 1000;
     const ALIAS_TO_BASE_ID = {
       ARCTROOPER: "ARCTROOPER501ST", ARC_TROOPER: "ARCTROOPER501ST",
@@ -202,7 +202,7 @@
       currency: localStorage.getItem(CACHE_KEYS.currency) || detectCurrency(),
       layout: "auto", scope: "active_only", filterText: "",
       roster: null, activeBundles: [], guildRosters: null,
-      unitCatalog: new Map(), unitTypes: new Map(), openCards: new Set(), autoExpandedOnce: false
+      unitCatalog: new Map(), unitTypes: new Map(), openCards: new Set()
     };
 
     function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
@@ -282,8 +282,7 @@
         opt.textContent = `${m.name} (${m.code})`;
         sel.appendChild(opt);
       }
-      const saved = localStorage.getItem(CACHE_KEYS.allyCode);
-      if (saved && state.guildRosters[saved]) sel.value = saved;
+      sel.value = "";
     }
 
     async function loadRepoSyncData() {
@@ -303,8 +302,7 @@
           const timeLabel = updatedAt ? new Date(updatedAt).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "Recently";
           const guildCount = state.guildRosters ? Object.keys(state.guildRosters).length : 0;
           document.getElementById("packFeedStatus").textContent = `Synced ${timeLabel} · ${guildCount} guild rosters ready`;
-          if (localStorage.getItem(CACHE_KEYS.allyCode)) handleScan();
-          else renderResults();
+          renderResults();
           return;
         }
       }
@@ -407,6 +405,13 @@
 
     function itemCount(bundleId) { const b = state.activeBundles.find((x) => x.id === bundleId); return b ? b.units.length : 0; }
 
+    function statusOrder(status) {
+      if (status === "ACTIVE") return 0;
+      if (status === "UPCOMING") return 1;
+      if (status === "PERMANENT") return 2;
+      return 3;
+    }
+
     function renderBundleCard(item, rankLabel) {
       const isOpen = state.openCards.has(item.id), safeId = escapeHtml(item.id);
       const status = item.status || (item.hasPrice ? "ACTIVE" : "CATALOG");
@@ -471,18 +476,17 @@
       if (q) scoped = scoped.filter((b) => b.name.toLowerCase().includes(q) || b.summary.toLowerCase().includes(q) || b.units.some((u) => (u.name || "").toLowerCase().includes(q)));
 
       const evaluated = scoped.map((b) => evaluateBundle(b, state.roster));
-      const upgradeable = evaluated.filter((e) => e.upgradedCount > 0).sort((a, b) => {
+      const sortFn = (a, b) => {
+        const sa = statusOrder(a.status), sb = statusOrder(b.status);
+        if (sa !== sb) return sa - sb;
         if (a.hasPrice && b.hasPrice && a.costPerUpgrade !== b.costPerUpgrade) return a.costPerUpgrade - b.costPerUpgrade;
         if (a.hasPrice !== b.hasPrice) return a.hasPrice ? -1 : 1;
         if (b.upgradedCount !== a.upgradedCount) return b.upgradedCount - a.upgradedCount;
         return b.score - a.score;
-      });
-      const noUpgrades = evaluated.filter((e) => e.upgradedCount === 0);
+      };
 
-      if (!state.autoExpandedOnce && upgradeable.length > 0) {
-        state.openCards.add(upgradeable[0].id);
-        state.autoExpandedOnce = true;
-      }
+      const upgradeable = evaluated.filter((e) => e.upgradedCount > 0).sort(sortFn);
+      const noUpgrades = evaluated.filter((e) => e.upgradedCount === 0).sort(sortFn);
 
       const gridClass = state.layout === "desktop" ? "cards-grid desktop-cols" : "cards-grid";
       let html = `<div class="section-heading"><h2>Best Upgrades For Your Roster</h2><span>${upgradeable.length} bundle${upgradeable.length === 1 ? "" : "s"} with upgrades</span></div>`;
@@ -519,23 +523,17 @@
     document.getElementById("guildMemberSelect").addEventListener("change", (e) => {
       if (!e.target.value) return;
       document.getElementById("allyInput").value = e.target.value;
+      e.target.value = "";
       handleScan();
     });
-
-    const savedAlly = localStorage.getItem(CACHE_KEYS.allyCode);
-    if (savedAlly) document.getElementById("allyInput").value = savedAlly;
 
     async function handleScan() {
       const raw = document.getElementById("allyInput").value.trim(), status = document.getElementById("statusLine"), btn = document.getElementById("scanBtn"), code = parseAllyCode(raw);
       if (!code) { state.roster = null; renderResults(); status.className = "error"; status.textContent = "Please enter a valid 9-digit ally code or swgoh.gg profile URL."; return; }
-      localStorage.setItem(CACHE_KEYS.allyCode, code);
-      const guildSel = document.getElementById("guildMemberSelect");
-      if (guildSel && state.guildRosters && state.guildRosters[code]) guildSel.value = code;
       btn.disabled = true; status.className = ""; status.textContent = `Loading roster for ${code}...`;
       const result = await fetchRoster(code); btn.disabled = false;
       if (!result) { state.roster = null; renderResults(); status.className = "error"; status.textContent = `Could not load roster for ${code}.`; return; }
       state.roster = result.roster;
-      state.autoExpandedOnce = false;
       state.openCards.clear();
       status.className = "ok"; status.textContent = `Showing results for ${result.roster.playerName} (${result.roster.allyCode}).`;
       renderResults();
