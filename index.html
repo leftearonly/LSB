@@ -68,6 +68,12 @@
     .status-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; font-size: 0.82rem; color: var(--text-muted); }
     .status-row .ok { color: var(--green); }
     .status-row .error { color: var(--accent-crimson-bright); }
+    .sync-cycle-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border-subtle);
+      font-size: 0.78rem; color: var(--text-muted);
+    }
+    .sync-cycle-bar strong { color: var(--text-main); font-weight: 600; }
     .roster-banner {
       display: none; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
       background: rgba(86, 143, 152, 0.14); border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 16px;
@@ -153,6 +159,10 @@
         <span id="statusLine">Pick your name or enter a 9-digit ally code to check Lightspeed Bundle upgrades.</span>
         <span id="packFeedStatus">Loading bundle catalog...</span>
       </div>
+      <div id="syncCycleBar" class="sync-cycle-bar">
+        <span>Rosters: loading schedule...</span>
+        <span>Store Prices: loading schedule...</span>
+      </div>
     </section>
 
     <div id="rosterBanner" class="roster-banner">
@@ -208,6 +218,21 @@
     function escapeHtml(str) { return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;"); }
     function safeUrl(url) { try { const u = new URL(url, "https://swgoh.gg"); if (u.protocol !== "https:" && u.protocol !== "http:") return "https://swgoh.gg/packs/"; return u.pathname.startsWith("/packs/") ? u.origin + u.pathname.replace(/-/g, "_") + u.search + u.hash : u.href; } catch (_) { return "https://swgoh.gg/packs/"; } }
     function normName(str) { return String(str || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
+
+    function formatShortTime(val) {
+      if (!val) return "Pending";
+      const d = val instanceof Date ? val : new Date(val);
+      if (Number.isNaN(d.getTime())) return "Pending";
+      return d.toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    }
+
+    function getNextHalfHour() {
+      const d = new Date();
+      d.setSeconds(0, 0);
+      if (d.getMinutes() < 30) d.setMinutes(30);
+      else { d.setMinutes(0); d.setHours(d.getHours() + 1); }
+      return d;
+    }
 
     function detectCurrency() {
       const tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "").toLowerCase();
@@ -285,6 +310,27 @@
       sel.value = "";
     }
 
+    function renderSyncCycleBar(guildData, packsData) {
+      const bar = document.getElementById("syncCycleBar");
+      if (!bar) return;
+
+      const rosterLast = formatShortTime(guildData?.updatedAt);
+      const rosterNext = formatShortTime(getNextHalfHour());
+
+      const priceIso = (!Array.isArray(packsData) && (packsData?.liveCheckedAt || packsData?.updatedAt)) || null;
+      const priceLast = formatShortTime(priceIso);
+      let priceNextText = "Every 24h";
+      if (!Array.isArray(packsData) && packsData?.liveCheckedAt) {
+        const nextCheck = new Date(new Date(packsData.liveCheckedAt).getTime() + 24 * 3600 * 1000);
+        priceNextText = nextCheck <= new Date() ? "Next 30m cycle" : formatShortTime(nextCheck);
+      }
+
+      bar.innerHTML = `
+        <span><strong>Rosters (30m check):</strong> Last changed ${escapeHtml(rosterLast)} &bull; Next check ~${escapeHtml(rosterNext)}</span>
+        <span><strong>Store Prices (24h):</strong> Last checked ${escapeHtml(priceLast)} &bull; Next ~${escapeHtml(priceNextText)}</span>
+      `;
+    }
+
     async function loadRepoSyncData() {
       const [unitsData, packsData, guildData] = await Promise.all([
         tryFetchLocalRepoJson("./data/units.json"), tryFetchLocalRepoJson("./data/packs.json"), tryFetchLocalRepoJson("./data/guild_rosters.json")
@@ -294,15 +340,15 @@
         state.guildRosters = guildData.rosters || guildData;
         populateGuildDropdown();
       }
-if (packsData) {
+      renderSyncCycleBar(guildData, packsData);
+
+      if (packsData) {
         const list = Array.isArray(packsData) ? packsData : packsData.packs;
-        const times = [guildData?.updatedAt, !Array.isArray(packsData) ? packsData.updatedAt : null].filter(Boolean).sort();
-        const updatedAt = times.length ? times[times.length - 1] : null;
         if (Array.isArray(list) && list.length > 0) {
           state.activeBundles = list;
-          const timeLabel = updatedAt ? new Date(updatedAt).toLocaleString([], { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "Recently";
           const guildCount = state.guildRosters ? Object.keys(state.guildRosters).length : 0;
-          document.getElementById("packFeedStatus").textContent = `Synced ${timeLabel} · ${guildCount} guild rosters ready`;
+          const pricedCount = list.filter((p) => typeof p.priceUsd === "number" && p.priceUsd > 0).length;
+          document.getElementById("packFeedStatus").textContent = `${guildCount} guild rosters · ${pricedCount} priced packs ready`;
           renderResults();
           return;
         }
