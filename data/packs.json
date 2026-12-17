@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:04:36.355386+00:00",
+  "updatedAt": "2026-12-17T01:11:10.411870+00:00",
   "packs": [
     {
       "id": "pirate_king_lightspeed",
@@ -177,11 +177,11 @@
     {
       "id": "master_kenobi_lightspeed_iii",
       "name": "Master Kenobi Lightspeed III",
-      "priceUsd": null,
-      "status": "CATALOG",
+      "priceUsd": 34.99,
+      "status": "ACTIVE",
       "discountTag": null,
       "summary": "15 units up to Relic 8",
-      "url": "https://swgoh.gg/packs/",
+      "url": "https://swgoh.gg/packs/master_kenobi_lightspeed_iii/",
       "units": [
         {
           "baseId": "MACEWINDU",
