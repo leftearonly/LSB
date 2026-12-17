@@ -124,8 +124,12 @@ def load_units(session: cffi_requests.Session, loc: dict[str, str]) -> dict[str,
         units_by_id[base_id] = rec
         minimal.append(rec)
     if minimal:
-        UNITS_FILE.write_text(json.dumps(minimal, indent=2), encoding="utf-8")
-        print(f"[units] Saved {len(minimal)} units.")
+        old_units = json.loads(UNITS_FILE.read_text(encoding="utf-8")) if UNITS_FILE.exists() else None
+        if old_units != minimal:
+            UNITS_FILE.write_text(json.dumps(minimal, indent=2), encoding="utf-8")
+            print(f"[units] Updated {len(minimal)} units.")
+        else:
+            print(f"[units] Unchanged ({len(minimal)} units); skipped write.")
     return units_by_id
 
 
@@ -329,7 +333,7 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
             "units": unit_list,
         })
 
-if packs:
+    if packs:
         old_packs = json.loads(PACKS_FILE.read_text(encoding="utf-8")).get("packs") if PACKS_FILE.exists() else None
         if old_packs != packs:
             PACKS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2), encoding="utf-8")
@@ -389,7 +393,7 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
 
         rosters[ally_code] = {"data": {"ally_code": ally_code, "name": p.get("name", f"Player {ally_code}"), "galactic_power": gp}, "units": compact_units}
 
-if rosters:
+    if rosters:
         old_rosters = json.loads(GUILD_ROSTERS_FILE.read_text(encoding="utf-8")).get("rosters") if GUILD_ROSTERS_FILE.exists() else None
         if old_rosters != rosters:
             GUILD_ROSTERS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}), encoding="utf-8")
