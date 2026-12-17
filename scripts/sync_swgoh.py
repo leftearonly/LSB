@@ -329,9 +329,13 @@ def sync_packs_from_gamedata(session: cffi_requests.Session, loc: dict[str, str]
             "units": unit_list,
         })
 
-    if packs:
-        PACKS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2), encoding="utf-8")
-        print(f"[packs] Saved {len(packs)} bundles ({sum(1 for p in packs if p['priceUsd'])} priced) to {PACKS_FILE}.")
+if packs:
+        old_packs = json.loads(PACKS_FILE.read_text(encoding="utf-8")).get("packs") if PACKS_FILE.exists() else None
+        if old_packs != packs:
+            PACKS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "packs": packs}, indent=2), encoding="utf-8")
+            print(f"[packs] Updated {len(packs)} bundles ({sum(1 for p in packs if p['priceUsd'])} priced) in {PACKS_FILE}.")
+        else:
+            print("[packs] Unchanged; skipped write.")
 
 
 def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
@@ -385,9 +389,13 @@ def sync_guild_rosters_comlink(units_by_id: dict[str, dict]) -> None:
 
         rosters[ally_code] = {"data": {"ally_code": ally_code, "name": p.get("name", f"Player {ally_code}"), "galactic_power": gp}, "units": compact_units}
 
-    if rosters:
-        GUILD_ROSTERS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}), encoding="utf-8")
-        print(f"[guild] Saved {len(rosters)} guild rosters.")
+if rosters:
+        old_rosters = json.loads(GUILD_ROSTERS_FILE.read_text(encoding="utf-8")).get("rosters") if GUILD_ROSTERS_FILE.exists() else None
+        if old_rosters != rosters:
+            GUILD_ROSTERS_FILE.write_text(json.dumps({"updatedAt": datetime.now(timezone.utc).isoformat(), "rosters": rosters}), encoding="utf-8")
+            print(f"[guild] Updated {len(rosters)} guild rosters.")
+        else:
+            print("[guild] Rosters unchanged; skipped write.")
 
 
 def main() -> None:
