@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:42:21.396623+00:00",
+  "updatedAt": "2026-12-21T05:44:57.482529+00:00",
   "liveCheckedAt": "2026-12-21T03:40:26.268318+00:00",
   "packs": [
     {
@@ -4626,6 +4626,94 @@
           "isShip": false,
           "targetRelic": null,
           "targetStars": 4
+        }
+      ]
+    },
+    {
+      "id": "lord_of_the_sith_lightspeed",
+      "name": "Lord of the Sith LSB II",
+      "priceUsd": 24.99,
+      "status": "ACTIVE",
+      "discountTag": "50% OFF",
+      "summary": "11 units up to Relic 7",
+      "url": "https://swgoh.gg/packs/lord_of_the_sith_lsb_ii/",
+      "units": [
+        {
+          "baseId": "CT5555",
+          "name": "CT-5555 \"Fives\"",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "CT210408",
+          "name": "CT-21-0408 \"Echo\"",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "ARCTROOPER501ST",
+          "name": "ARC Trooper",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "CT7567",
+          "name": "CT-7567 \"Rex\"",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "TUSKENRAIDER",
+          "name": "Tusken Raider",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "EMBO",
+          "name": "Embo",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "COUNTDOOKU",
+          "name": "Count Dooku",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "ZAMWESELL",
+          "name": "Zam Wesell",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "GRANDMOFFTARKIN",
+          "name": "Grand Moff Tarkin",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "NUTEGUNRAY",
+          "name": "Nute Gunray",
+          "isShip": false,
+          "targetRelic": 7,
+          "targetStars": null
+        },
+        {
+          "baseId": "YWINGCLONEWARS",
+          "name": "BTL-B Y-wing Starfighter",
+          "isShip": true,
+          "targetRelic": null,
+          "targetStars": 7
         }
       ]
     },
