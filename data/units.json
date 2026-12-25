@@ -1,1885 +1,1885 @@
 [
   {
     "base_id": "BADBATCHECHO",
-    "name": "Echo",
+    "name": "BADBATCHECHO",
     "url": "/characters/badbatchecho/",
     "combat_type": 1
   },
   {
     "base_id": "GREEDO",
-    "name": "Greedo",
+    "name": "GREEDO",
     "url": "/characters/greedo/",
     "combat_type": 1
   },
   {
     "base_id": "GRANDINQUISITOR",
-    "name": "Grand Inquisitor",
+    "name": "GRANDINQUISITOR",
     "url": "/characters/grandinquisitor/",
     "combat_type": 1
   },
   {
     "base_id": "BB8",
-    "name": "BB-8",
+    "name": "BB8",
     "url": "/characters/bb8/",
     "combat_type": 1
   },
   {
     "base_id": "GEONOSIANSTARFIGHTER2",
-    "name": "Geonosian Soldier's Starfighter",
+    "name": "GEONOSIANSTARFIGHTER2",
     "url": "/ships/geonosianstarfighter2/",
     "combat_type": 2
   },
   {
     "base_id": "YWINGREBEL",
-    "name": "Rebel Y-wing",
+    "name": "YWINGREBEL",
     "url": "/ships/ywingrebel/",
     "combat_type": 2
   },
   {
     "base_id": "BRUTUS",
-    "name": "Brutus",
+    "name": "BRUTUS",
     "url": "/characters/brutus/",
     "combat_type": 1
   },
   {
     "base_id": "FIRSTORDERTIEPILOT",
-    "name": "First Order TIE Pilot",
+    "name": "FIRSTORDERTIEPILOT",
     "url": "/characters/firstordertiepilot/",
     "combat_type": 1
   },
   {
     "base_id": "UGNAUGHT",
-    "name": "Ugnaught",
+    "name": "UGNAUGHT",
     "url": "/characters/ugnaught/",
     "combat_type": 1
   },
   {
     "base_id": "HOTHREBELSOLDIER",
-    "name": "Hoth Rebel Soldier",
+    "name": "HOTHREBELSOLDIER",
     "url": "/characters/hothrebelsoldier/",
     "combat_type": 1
   },
   {
     "base_id": "EMPERORSSHUTTLE",
-    "name": "Emperor's Shuttle",
+    "name": "EMPERORSSHUTTLE",
     "url": "/ships/emperorsshuttle/",
     "combat_type": 2
   },
   {
     "base_id": "QUIGONJINN",
-    "name": "Qui-Gon Jinn",
+    "name": "QUIGONJINN",
     "url": "/characters/quigonjinn/",
     "combat_type": 1
   },
   {
     "base_id": "GEONOSIANSTARFIGHTER3",
-    "name": "Geonosian Spy's Starfighter",
+    "name": "GEONOSIANSTARFIGHTER3",
     "url": "/ships/geonosianstarfighter3/",
     "combat_type": 2
   },
   {
     "base_id": "JYNERSO",
-    "name": "Jyn Erso",
+    "name": "JYNERSO",
     "url": "/characters/jynerso/",
     "combat_type": 1
   },
   {
     "base_id": "BARRISSOFFEE",
-    "name": "Barriss Offee",
+    "name": "BARRISSOFFEE",
     "url": "/characters/barrissoffee/",
     "combat_type": 1
   },
   {
     "base_id": "BWINGREBEL",
-    "name": "Rebel B-wing",
+    "name": "BWINGREBEL",
     "url": "/ships/bwingrebel/",
     "combat_type": 2
   },
   {
     "base_id": "ADMIRALACKBAR",
-    "name": "Admiral Ackbar",
+    "name": "ADMIRALACKBAR",
     "url": "/characters/admiralackbar/",
     "combat_type": 1
   },
   {
     "base_id": "HONDO",
-    "name": "Hondo Ohnaka",
+    "name": "HONDO",
     "url": "/characters/hondo/",
     "combat_type": 1
   },
   {
     "base_id": "DIRECTORKRENNIC",
-    "name": "Director Krennic",
+    "name": "DIRECTORKRENNIC",
     "url": "/characters/directorkrennic/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALEXECUTOR",
-    "name": "Executor",
+    "name": "CAPITALEXECUTOR",
     "url": "/ships/capitalexecutor/",
     "combat_type": 2
   },
   {
     "base_id": "EPIXPOE",
-    "name": "Resistance Hero Poe",
+    "name": "EPIXPOE",
     "url": "/characters/epixpoe/",
     "combat_type": 1
   },
   {
     "base_id": "MACEWINDU",
-    "name": "Mace Windu",
+    "name": "MACEWINDU",
     "url": "/characters/macewindu/",
     "combat_type": 1
   },
   {
     "base_id": "ROSETICO",
-    "name": "Rose Tico",
+    "name": "ROSETICO",
     "url": "/characters/rosetico/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHJARJAR",
-    "name": "Darth Jar Jar",
+    "name": "DARTHJARJAR",
     "url": "/characters/darthjarjar/",
     "combat_type": 1
   },
   {
     "base_id": "EWOKELDER",
-    "name": "Ewok Elder",
+    "name": "EWOKELDER",
     "url": "/characters/ewokelder/",
     "combat_type": 1
   },
   {
     "base_id": "GEONOSIANSTARFIGHTER1",
-    "name": "Sun Fac's Geonosian Starfighter",
+    "name": "GEONOSIANSTARFIGHTER1",
     "url": "/ships/geonosianstarfighter1/",
     "combat_type": 2
   },
   {
     "base_id": "DEPABILLABA",
-    "name": "Depa Billaba",
+    "name": "DEPABILLABA",
     "url": "/characters/depabillaba/",
     "combat_type": 1
   },
   {
     "base_id": "AMILYNHOLDO",
-    "name": "Amilyn Holdo",
+    "name": "AMILYNHOLDO",
     "url": "/characters/amilynholdo/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALCHIMAERA",
-    "name": "Chimaera",
+    "name": "CAPITALCHIMAERA",
     "url": "/ships/capitalchimaera/",
     "combat_type": 2
   },
   {
     "base_id": "QUEENAMIDALA",
-    "name": "Queen Amidala",
+    "name": "QUEENAMIDALA",
     "url": "/characters/queenamidala/",
     "combat_type": 1
   },
   {
     "base_id": "CARSONTEVA",
-    "name": "Captain Carson Teva",
+    "name": "CARSONTEVA",
     "url": "/characters/carsonteva/",
     "combat_type": 1
   },
   {
     "base_id": "B1MERCDROID",
-    "name": "Mercenary Guard Droid (B1)",
+    "name": "B1MERCDROID",
     "url": "/characters/b1mercdroid/",
     "combat_type": 1
   },
   {
     "base_id": "PADAWANSABINE",
-    "name": "Padawan Sabine Wren",
+    "name": "PADAWANSABINE",
     "url": "/characters/padawansabine/",
     "combat_type": 1
   },
   {
     "base_id": "JABBATHEHUTT",
-    "name": "Jabba the Hutt",
+    "name": "JABBATHEHUTT",
     "url": "/characters/jabbathehutt/",
     "combat_type": 1
   },
   {
     "base_id": "ARCTROOPER501ST",
-    "name": "ARC Trooper",
+    "name": "ARCTROOPER501ST",
     "url": "/characters/arctrooper501st/",
     "combat_type": 1
   },
   {
     "base_id": "OUTRIDER",
-    "name": "Outrider",
+    "name": "OUTRIDER",
     "url": "/ships/outrider/",
     "combat_type": 2
   },
   {
     "base_id": "EBONHAWK",
-    "name": "Ebon Hawk",
+    "name": "EBONHAWK",
     "url": "/ships/ebonhawk/",
     "combat_type": 2
   },
   {
     "base_id": "CORUSCANTUNDERWORLDPOLICE",
-    "name": "Coruscant Underworld Police",
+    "name": "CORUSCANTUNDERWORLDPOLICE",
     "url": "/characters/coruscantunderworldpolice/",
     "combat_type": 1
   },
   {
     "base_id": "BIGGSDARKLIGHTER",
-    "name": "Biggs Darklighter",
+    "name": "BIGGSDARKLIGHTER",
     "url": "/characters/biggsdarklighter/",
     "combat_type": 1
   },
   {
     "base_id": "MERRIN",
-    "name": "Merrin",
+    "name": "MERRIN",
     "url": "/characters/merrin/",
     "combat_type": 1
   },
   {
     "base_id": "IG90",
-    "name": "IG-90",
+    "name": "IG90",
     "url": "/characters/ig90/",
     "combat_type": 1
   },
   {
     "base_id": "EPIXFINN",
-    "name": "Resistance Hero Finn",
+    "name": "EPIXFINN",
     "url": "/characters/epixfinn/",
     "combat_type": 1
   },
   {
     "base_id": "GEONOSIANSPY",
-    "name": "Geonosian Spy",
+    "name": "GEONOSIANSPY",
     "url": "/characters/geonosianspy/",
     "combat_type": 1
   },
   {
     "base_id": "LUMINARAUNDULI",
-    "name": "Luminara Unduli",
+    "name": "LUMINARAUNDULI",
     "url": "/characters/luminaraunduli/",
     "combat_type": 1
   },
   {
     "base_id": "UNDERCOVERLANDO",
-    "name": "Skiff Guard (Lando Calrissian)",
+    "name": "UNDERCOVERLANDO",
     "url": "/characters/undercoverlando/",
     "combat_type": 1
   },
   {
     "base_id": "EDRIOTWOTUBES",
-    "name": "Edrio Two Tubes",
+    "name": "EDRIOTWOTUBES",
     "url": "/characters/edriotwotubes/",
     "combat_type": 1
   },
   {
     "base_id": "OMEGAS3",
-    "name": "Omega (Fugitive)",
+    "name": "OMEGAS3",
     "url": "/characters/omegas3/",
     "combat_type": 1
   },
   {
     "base_id": "LOBOT",
-    "name": "Lobot",
+    "name": "LOBOT",
     "url": "/characters/lobot/",
     "combat_type": 1
   },
   {
     "base_id": "STARKILLER",
-    "name": "Starkiller",
+    "name": "STARKILLER",
     "url": "/characters/starkiller/",
     "combat_type": 1
   },
   {
     "base_id": "XWINGRESISTANCE",
-    "name": "Resistance X-wing",
+    "name": "XWINGRESISTANCE",
     "url": "/ships/xwingresistance/",
     "combat_type": 2
   },
   {
     "base_id": "MAJORPARTAGAZ",
-    "name": "Major Partagaz",
+    "name": "MAJORPARTAGAZ",
     "url": "/characters/majorpartagaz/",
     "combat_type": 1
   },
   {
     "base_id": "BLADEOFDORIN",
-    "name": "Plo Koon's Jedi Starfighter",
+    "name": "BLADEOFDORIN",
     "url": "/ships/bladeofdorin/",
     "combat_type": 2
   },
   {
     "base_id": "GRIEVOUS",
-    "name": "General Grievous",
+    "name": "GRIEVOUS",
     "url": "/characters/grievous/",
     "combat_type": 1
   },
   {
     "base_id": "BAYLANSKOLL",
-    "name": "Baylan Skoll",
+    "name": "BAYLANSKOLL",
     "url": "/characters/baylanskoll/",
     "combat_type": 1
   },
   {
     "base_id": "INQUISITORBARRISS",
-    "name": "Inquisitor Barriss",
+    "name": "INQUISITORBARRISS",
     "url": "/characters/inquisitorbarriss/",
     "combat_type": 1
   },
   {
     "base_id": "EMBO",
-    "name": "Embo",
+    "name": "EMBO",
     "url": "/characters/embo/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALNEGOTIATOR",
-    "name": "Negotiator",
+    "name": "CAPITALNEGOTIATOR",
     "url": "/ships/capitalnegotiator/",
     "combat_type": 2
   },
   {
     "base_id": "BADBATCHWRECKER",
-    "name": "Wrecker",
+    "name": "BADBATCHWRECKER",
     "url": "/characters/badbatchwrecker/",
     "combat_type": 1
   },
   {
     "base_id": "GLLEIA",
-    "name": "Leia Organa",
+    "name": "GLLEIA",
     "url": "/characters/glleia/",
     "combat_type": 1
   },
   {
     "base_id": "GRANDMASTERYODA",
-    "name": "Grand Master Yoda",
+    "name": "GRANDMASTERYODA",
     "url": "/characters/grandmasteryoda/",
     "combat_type": 1
   },
   {
     "base_id": "DEATHTROOPERPERIDEA",
-    "name": "Death Trooper (Peridea)",
+    "name": "DEATHTROOPERPERIDEA",
     "url": "/characters/deathtrooperperidea/",
     "combat_type": 1
   },
   {
     "base_id": "PLOKOON",
-    "name": "Plo Koon",
+    "name": "PLOKOON",
     "url": "/characters/plokoon/",
     "combat_type": 1
   },
   {
     "base_id": "FIRSTORDERSPECIALFORCESPILOT",
-    "name": "First Order SF TIE Pilot",
+    "name": "FIRSTORDERSPECIALFORCESPILOT",
     "url": "/characters/firstorderspecialforcespilot/",
     "combat_type": 1
   },
   {
     "base_id": "COLONELSTARCK",
-    "name": "Colonel Starck",
+    "name": "COLONELSTARCK",
     "url": "/characters/colonelstarck/",
     "combat_type": 1
   },
   {
     "base_id": "MILLENNIUMFALCONPRISTINE",
-    "name": "Lando's Millennium Falcon",
+    "name": "MILLENNIUMFALCONPRISTINE",
     "url": "/ships/millenniumfalconpristine/",
     "combat_type": 2
   },
   {
     "base_id": "DARKREY",
-    "name": "Rey (Dark Side Vision)",
+    "name": "DARKREY",
     "url": "/characters/darkrey/",
     "combat_type": 1
   },
   {
     "base_id": "JOLEEBINDO",
-    "name": "Jolee Bindo",
+    "name": "JOLEEBINDO",
     "url": "/characters/joleebindo/",
     "combat_type": 1
   },
   {
     "base_id": "RAVENSCLAW",
-    "name": "Raven's Claw",
+    "name": "RAVENSCLAW",
     "url": "/ships/ravensclaw/",
     "combat_type": 2
   },
   {
     "base_id": "FIRSTORDERTIEECHELON",
-    "name": "TIE Echelon",
+    "name": "FIRSTORDERTIEECHELON",
     "url": "/ships/firstordertieechelon/",
     "combat_type": 2
   },
   {
     "base_id": "NIGHTSISTERSPIRIT",
-    "name": "Nightsister Spirit",
+    "name": "NIGHTSISTERSPIRIT",
     "url": "/characters/nightsisterspirit/",
     "combat_type": 1
   },
   {
     "base_id": "JAWA",
-    "name": "Jawa",
+    "name": "JAWA",
     "url": "/characters/jawa/",
     "combat_type": 1
   },
   {
     "base_id": "SCARIFREBEL",
-    "name": "Scarif Rebel Pathfinder",
+    "name": "SCARIFREBEL",
     "url": "/characters/scarifrebel/",
     "combat_type": 1
   },
   {
     "base_id": "MORGANELSBETH",
-    "name": "Morgan Elsbeth",
+    "name": "MORGANELSBETH",
     "url": "/characters/morganelsbeth/",
     "combat_type": 1
   },
   {
     "base_id": "KELLERANBEQ",
-    "name": "Kelleran Beq",
+    "name": "KELLERANBEQ",
     "url": "/characters/kelleranbeq/",
     "combat_type": 1
   },
   {
     "base_id": "ZAALBAR",
-    "name": "Zaalbar",
+    "name": "ZAALBAR",
     "url": "/characters/zaalbar/",
     "combat_type": 1
   },
   {
     "base_id": "SCYTHE",
-    "name": "Scythe",
+    "name": "SCYTHE",
     "url": "/ships/scythe/",
     "combat_type": 2
   },
   {
     "base_id": "COMMANDERLUKESKYWALKER",
-    "name": "Commander Luke Skywalker",
+    "name": "COMMANDERLUKESKYWALKER",
     "url": "/characters/commanderlukeskywalker/",
     "combat_type": 1
   },
   {
     "base_id": "PUNISHINGONE",
-    "name": "Punishing One",
+    "name": "PUNISHINGONE",
     "url": "/ships/punishingone/",
     "combat_type": 2
   },
   {
     "base_id": "NIGHTSISTERINITIATE",
-    "name": "Nightsister Initiate",
+    "name": "NIGHTSISTERINITIATE",
     "url": "/characters/nightsisterinitiate/",
     "combat_type": 1
   },
   {
     "base_id": "HANSOLO",
-    "name": "Han Solo",
+    "name": "HANSOLO",
     "url": "/characters/hansolo/",
     "combat_type": 1
   },
   {
     "base_id": "TIEFIGHTERFIRSTORDER",
-    "name": "First Order TIE Fighter",
+    "name": "TIEFIGHTERFIRSTORDER",
     "url": "/ships/tiefighterfirstorder/",
     "combat_type": 2
   },
   {
     "base_id": "YWINGCLONEWARS",
-    "name": "BTL-B Y-wing Starfighter",
+    "name": "YWINGCLONEWARS",
     "url": "/ships/ywingclonewars/",
     "combat_type": 2
   },
   {
     "base_id": "HK47",
-    "name": "HK-47",
+    "name": "HK47",
     "url": "/characters/hk47/",
     "combat_type": 1
   },
   {
     "base_id": "CT7567",
-    "name": "CT-7567 \"Rex\"",
+    "name": "CT7567",
     "url": "/characters/ct7567/",
     "combat_type": 1
   },
   {
     "base_id": "DARKTROOPER",
-    "name": "Dark Trooper",
+    "name": "DARKTROOPER",
     "url": "/characters/darktrooper/",
     "combat_type": 1
   },
   {
     "base_id": "ARC170REX",
-    "name": "Rex's ARC-170",
+    "name": "ARC170REX",
     "url": "/ships/arc170rex/",
     "combat_type": 2
   },
   {
     "base_id": "DOCTORAPHRA",
-    "name": "Doctor Aphra",
+    "name": "DOCTORAPHRA",
     "url": "/characters/doctoraphra/",
     "combat_type": 1
   },
   {
     "base_id": "TRIPLEZERO",
-    "name": "0-0-0",
+    "name": "TRIPLEZERO",
     "url": "/characters/triplezero/",
     "combat_type": 1
   },
   {
     "base_id": "OPERATIVE",
-    "name": "CX-2",
+    "name": "OPERATIVE",
     "url": "/characters/operative/",
     "combat_type": 1
   },
   {
     "base_id": "GLREY",
-    "name": "Rey",
+    "name": "GLREY",
     "url": "/characters/glrey/",
     "combat_type": 1
   },
   {
     "base_id": "MISSIONVAO",
-    "name": "Mission Vao",
+    "name": "MISSIONVAO",
     "url": "/characters/missionvao/",
     "combat_type": 1
   },
   {
     "base_id": "COMMANDERAHSOKA",
-    "name": "Commander Ahsoka Tano",
+    "name": "COMMANDERAHSOKA",
     "url": "/characters/commanderahsoka/",
     "combat_type": 1
   },
   {
     "base_id": "JEDISTARFIGHTERCONSULAR",
-    "name": "Jedi Consular's Starfighter",
+    "name": "JEDISTARFIGHTERCONSULAR",
     "url": "/ships/jedistarfighterconsular/",
     "combat_type": 2
   },
   {
     "base_id": "BADBATCHHUNTER",
-    "name": "Hunter",
+    "name": "BADBATCHHUNTER",
     "url": "/characters/badbatchhunter/",
     "combat_type": 1
   },
   {
     "base_id": "AHSOKATANO",
-    "name": "Ahsoka Tano (Snips)",
+    "name": "AHSOKATANO",
     "url": "/characters/ahsokatano/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHMALGUS",
-    "name": "Darth Malgus",
+    "name": "DARTHMALGUS",
     "url": "/characters/darthmalgus/",
     "combat_type": 1
   },
   {
     "base_id": "50RT",
-    "name": "50R-T",
+    "name": "50RT",
     "url": "/characters/50rt/",
     "combat_type": 1
   },
   {
     "base_id": "WATTAMBOR",
-    "name": "Wat Tambor",
+    "name": "WATTAMBOR",
     "url": "/characters/wattambor/",
     "combat_type": 1
   },
   {
     "base_id": "CARADUNE",
-    "name": "Cara Dune",
+    "name": "CARADUNE",
     "url": "/characters/caradune/",
     "combat_type": 1
   },
   {
     "base_id": "4LOM",
-    "name": "4-LOM",
+    "name": "4LOM",
     "url": "/characters/4lom/",
     "combat_type": 1
   },
   {
     "base_id": "JAXXON",
-    "name": "Jaxxon",
+    "name": "JAXXON",
     "url": "/characters/jaxxon/",
     "combat_type": 1
   },
   {
     "base_id": "JAWAENGINEER",
-    "name": "Jawa Engineer",
+    "name": "JAWAENGINEER",
     "url": "/characters/jawaengineer/",
     "combat_type": 1
   },
   {
     "base_id": "ARMORER",
-    "name": "The Armorer",
+    "name": "ARMORER",
     "url": "/characters/armorer/",
     "combat_type": 1
   },
   {
     "base_id": "LOGRAY",
-    "name": "Logray",
+    "name": "LOGRAY",
     "url": "/characters/logray/",
     "combat_type": 1
   },
   {
     "base_id": "ZAMWESELL",
-    "name": "Zam Wesell",
+    "name": "ZAMWESELL",
     "url": "/characters/zamwesell/",
     "combat_type": 1
   },
   {
     "base_id": "SMUGGLERHAN",
-    "name": "Veteran Smuggler Han Solo",
+    "name": "SMUGGLERHAN",
     "url": "/characters/smugglerhan/",
     "combat_type": 1
   },
   {
     "base_id": "MAZKANATA",
-    "name": "Maz Kanata",
+    "name": "MAZKANATA",
     "url": "/characters/mazkanata/",
     "combat_type": 1
   },
   {
     "base_id": "URORRURRR",
-    "name": "URoRRuR'R'R",
+    "name": "URORRURRR",
     "url": "/characters/urorrurrr/",
     "combat_type": 1
   },
   {
     "base_id": "DISGUISEDCLONETROOPER",
-    "name": "Disguised Clone Trooper",
+    "name": "DISGUISEDCLONETROOPER",
     "url": "/characters/disguisedclonetrooper/",
     "combat_type": 1
   },
   {
     "base_id": "BOBAFETTSCION",
-    "name": "Boba Fett, Scion of Jango",
+    "name": "BOBAFETTSCION",
     "url": "/characters/bobafettscion/",
     "combat_type": 1
   },
   {
     "base_id": "ZUCKUSS",
-    "name": "Zuckuss",
+    "name": "ZUCKUSS",
     "url": "/characters/zuckuss/",
     "combat_type": 1
   },
   {
     "base_id": "EZRAEXILE",
-    "name": "Ezra Bridger (Exile)",
+    "name": "EZRAEXILE",
     "url": "/characters/ezraexile/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHMALAK",
-    "name": "Darth Malak",
+    "name": "DARTHMALAK",
     "url": "/characters/darthmalak/",
     "combat_type": 1
   },
   {
     "base_id": "ANAKINKNIGHT",
-    "name": "Jedi Knight Anakin",
+    "name": "ANAKINKNIGHT",
     "url": "/characters/anakinknight/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHNIHILUS",
-    "name": "Darth Nihilus",
+    "name": "DARTHNIHILUS",
     "url": "/characters/darthnihilus/",
     "combat_type": 1
   },
   {
     "base_id": "MARAJADESKYWALKER",
-    "name": "Mara Jade Skywalker",
+    "name": "MARAJADESKYWALKER",
     "url": "/characters/marajadeskywalker/",
     "combat_type": 1
   },
   {
     "base_id": "GAUNTLETSTARFIGHTER",
-    "name": "Gauntlet Starfighter",
+    "name": "GAUNTLETSTARFIGHTER",
     "url": "/ships/gauntletstarfighter/",
     "combat_type": 2
   },
   {
     "base_id": "L3_37",
-    "name": "L3-37",
+    "name": "L3_37",
     "url": "/characters/l3_37/",
     "combat_type": 1
   },
   {
     "base_id": "BOOMADIER",
-    "name": "Gungan Boomadier",
+    "name": "BOOMADIER",
     "url": "/characters/boomadier/",
     "combat_type": 1
   },
   {
     "base_id": "SCORCH",
-    "name": "RC-1262 \"Scorch\"",
+    "name": "SCORCH",
     "url": "/characters/scorch/",
     "combat_type": 1
   },
   {
     "base_id": "ZORIIBLISS_V2",
-    "name": "Zorii Bliss",
+    "name": "ZORIIBLISS_V2",
     "url": "/characters/zoriibliss_v2/",
     "combat_type": 1
   },
   {
     "base_id": "YOUNGLANDO",
-    "name": "Young Lando Calrissian",
+    "name": "YOUNGLANDO",
     "url": "/characters/younglando/",
     "combat_type": 1
   },
   {
     "base_id": "GREEFKARGA",
-    "name": "Greef Karga",
+    "name": "GREEFKARGA",
     "url": "/characters/greefkarga/",
     "combat_type": 1
   },
   {
     "base_id": "DEATHTROOPER",
-    "name": "Death Trooper",
+    "name": "DEATHTROOPER",
     "url": "/characters/deathtrooper/",
     "combat_type": 1
   },
   {
     "base_id": "MOTHERTALZIN",
-    "name": "Mother Talzin",
+    "name": "MOTHERTALZIN",
     "url": "/characters/mothertalzin/",
     "combat_type": 1
   },
   {
     "base_id": "HOUNDSTOOTH",
-    "name": "Hound's Tooth",
+    "name": "HOUNDSTOOTH",
     "url": "/ships/houndstooth/",
     "combat_type": 2
   },
   {
     "base_id": "UWINGROGUEONE",
-    "name": "Cassian's U-wing",
+    "name": "UWINGROGUEONE",
     "url": "/ships/uwingrogueone/",
     "combat_type": 2
   },
   {
     "base_id": "MONMOTHMA",
-    "name": "Mon Mothma",
+    "name": "MONMOTHMA",
     "url": "/characters/monmothma/",
     "combat_type": 1
   },
   {
     "base_id": "MILLENNIUMFALCONEP7",
-    "name": "Rey's Millennium Falcon",
+    "name": "MILLENNIUMFALCONEP7",
     "url": "/ships/millenniumfalconep7/",
     "combat_type": 2
   },
   {
     "base_id": "POE",
-    "name": "Poe Dameron",
+    "name": "POE",
     "url": "/characters/poe/",
     "combat_type": 1
   },
   {
     "base_id": "GRANDADMIRALTHRAWN",
-    "name": "Grand Admiral Thrawn",
+    "name": "GRANDADMIRALTHRAWN",
     "url": "/characters/grandadmiralthrawn/",
     "combat_type": 1
   },
   {
     "base_id": "STORMTROOPER",
-    "name": "Stormtrooper",
+    "name": "STORMTROOPER",
     "url": "/characters/stormtrooper/",
     "combat_type": 1
   },
   {
     "base_id": "MG100STARFORTRESSSF17",
-    "name": "MG-100 StarFortress SF-17",
+    "name": "MG100STARFORTRESSSF17",
     "url": "/ships/mg100starfortresssf17/",
     "combat_type": 2
   },
   {
     "base_id": "CLONEWARSCHEWBACCA",
-    "name": "Clone Wars Chewbacca",
+    "name": "CLONEWARSCHEWBACCA",
     "url": "/characters/clonewarschewbacca/",
     "combat_type": 1
   },
   {
     "base_id": "ARC170CLONESERGEANT",
-    "name": "Clone Sergeant's ARC-170",
+    "name": "ARC170CLONESERGEANT",
     "url": "/ships/arc170clonesergeant/",
     "combat_type": 2
   },
   {
     "base_id": "ITHANO",
-    "name": "Captain Ithano",
+    "name": "ITHANO",
     "url": "/characters/ithano/",
     "combat_type": 1
   },
   {
     "base_id": "SITHPALPATINE",
-    "name": "Sith Eternal Emperor",
+    "name": "SITHPALPATINE",
     "url": "/characters/sithpalpatine/",
     "combat_type": 1
   },
   {
     "base_id": "OLDBENKENOBI",
-    "name": "Obi-Wan Kenobi (Old Ben)",
+    "name": "OLDBENKENOBI",
     "url": "/characters/oldbenkenobi/",
     "combat_type": 1
   },
   {
     "base_id": "WICKET",
-    "name": "Wicket",
+    "name": "WICKET",
     "url": "/characters/wicket/",
     "combat_type": 1
   },
   {
     "base_id": "GLAHSOKATANO",
-    "name": "Ahsoka Tano",
+    "name": "GLAHSOKATANO",
     "url": "/characters/glahsokatano/",
     "combat_type": 1
   },
   {
     "base_id": "HERASYNDULLAS3",
-    "name": "Hera Syndulla",
+    "name": "HERASYNDULLAS3",
     "url": "/characters/herasyndullas3/",
     "combat_type": 1
   },
   {
     "base_id": "BT1",
-    "name": "BT-1",
+    "name": "BT1",
     "url": "/characters/bt1/",
     "combat_type": 1
   },
   {
     "base_id": "TUSKENCHIEFTAIN",
-    "name": "Tusken Chieftain",
+    "name": "TUSKENCHIEFTAIN",
     "url": "/characters/tuskenchieftain/",
     "combat_type": 1
   },
   {
     "base_id": "TIEBOMBERIMPERIAL",
-    "name": "Imperial TIE Bomber",
+    "name": "TIEBOMBERIMPERIAL",
     "url": "/ships/tiebomberimperial/",
     "combat_type": 2
   },
   {
     "base_id": "BOBAFETT",
-    "name": "Boba Fett",
+    "name": "BOBAFETT",
     "url": "/characters/bobafett/",
     "combat_type": 1
   },
   {
     "base_id": "PADAWANOBIWAN",
-    "name": "Padawan Obi-Wan",
+    "name": "PADAWANOBIWAN",
     "url": "/characters/padawanobiwan/",
     "combat_type": 1
   },
   {
     "base_id": "YODADSV",
-    "name": "Yoda (Dark Side Vision)",
+    "name": "YODADSV",
     "url": "/characters/yodadsv/",
     "combat_type": 1
   },
   {
     "base_id": "R5D4",
-    "name": "R5-D4",
+    "name": "R5D4",
     "url": "/characters/r5d4/",
     "combat_type": 1
   },
   {
     "base_id": "TUSKENSHAMAN",
-    "name": "Tusken Shaman",
+    "name": "TUSKENSHAMAN",
     "url": "/characters/tuskenshaman/",
     "combat_type": 1
   },
   {
     "base_id": "CHEWBACCALEGENDARY",
-    "name": "Chewbacca",
+    "name": "CHEWBACCALEGENDARY",
     "url": "/characters/chewbaccalegendary/",
     "combat_type": 1
   },
   {
     "base_id": "MOFFGIDEONS1",
-    "name": "Moff Gideon",
+    "name": "MOFFGIDEONS1",
     "url": "/characters/moffgideons1/",
     "combat_type": 1
   },
   {
     "base_id": "SUPREMELEADERKYLOREN",
-    "name": "Supreme Leader Kylo Ren",
+    "name": "SUPREMELEADERKYLOREN",
     "url": "/characters/supremeleaderkyloren/",
     "combat_type": 1
   },
   {
     "base_id": "COMEUPPANCE",
-    "name": "Comeuppance",
+    "name": "COMEUPPANCE",
     "url": "/ships/comeuppance/",
     "combat_type": 2
   },
   {
     "base_id": "CANDEROUSORDO",
-    "name": "Canderous Ordo",
+    "name": "CANDEROUSORDO",
     "url": "/characters/canderousordo/",
     "combat_type": 1
   },
   {
     "base_id": "CALKESTIS",
-    "name": "Cal Kestis",
+    "name": "CALKESTIS",
     "url": "/characters/calkestis/",
     "combat_type": 1
   },
   {
     "base_id": "KLEYA",
-    "name": "Kleya Marki",
+    "name": "KLEYA",
     "url": "/characters/kleya/",
     "combat_type": 1
   },
   {
     "base_id": "FIRSTORDEROFFICERMALE",
-    "name": "First Order Officer",
+    "name": "FIRSTORDEROFFICERMALE",
     "url": "/characters/firstorderofficermale/",
     "combat_type": 1
   },
   {
     "base_id": "SNOWTROOPER",
-    "name": "Snowtrooper",
+    "name": "SNOWTROOPER",
     "url": "/characters/snowtrooper/",
     "combat_type": 1
   },
   {
     "base_id": "MOFFGIDEONS3",
-    "name": "Dark Trooper Moff Gideon",
+    "name": "MOFFGIDEONS3",
     "url": "/characters/moffgideons3/",
     "combat_type": 1
   },
   {
     "base_id": "SM33",
-    "name": "SM-33",
+    "name": "SM33",
     "url": "/characters/sm33/",
     "combat_type": 1
   },
   {
     "base_id": "CC2224",
-    "name": "CC-2224 \"Cody\"",
+    "name": "CC2224",
     "url": "/characters/cc2224/",
     "combat_type": 1
   },
   {
     "base_id": "ZEBS3",
-    "name": "Garazeb \"Zeb\" Orrelios",
+    "name": "ZEBS3",
     "url": "/characters/zebs3/",
     "combat_type": 1
   },
   {
     "base_id": "MAGNAGUARD",
-    "name": "IG-100 MagnaGuard",
+    "name": "MAGNAGUARD",
     "url": "/characters/magnaguard/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALMALEVOLENCE",
-    "name": "Malevolence",
+    "name": "CAPITALMALEVOLENCE",
     "url": "/ships/capitalmalevolence/",
     "combat_type": 2
   },
   {
     "base_id": "YOUNGHAN",
-    "name": "Young Han Solo",
+    "name": "YOUNGHAN",
     "url": "/characters/younghan/",
     "combat_type": 1
   },
   {
     "base_id": "JUHANI",
-    "name": "Juhani",
+    "name": "JUHANI",
     "url": "/characters/juhani/",
     "combat_type": 1
   },
   {
     "base_id": "CARTHONASI",
-    "name": "Carth Onasi",
+    "name": "CARTHONASI",
     "url": "/characters/carthonasi/",
     "combat_type": 1
   },
   {
     "base_id": "KYLEKATARN",
-    "name": "Kyle Katarn",
+    "name": "KYLEKATARN",
     "url": "/characters/kylekatarn/",
     "combat_type": 1
   },
   {
     "base_id": "SITHFIGHTER",
-    "name": "Sith Fighter",
+    "name": "SITHFIGHTER",
     "url": "/ships/sithfighter/",
     "combat_type": 2
   },
   {
     "base_id": "KXSECURITYDROID",
-    "name": "KX Security Droid",
+    "name": "KXSECURITYDROID",
     "url": "/characters/kxsecuritydroid/",
     "combat_type": 1
   },
   {
     "base_id": "COBBVANTH",
-    "name": "Cobb Vanth",
+    "name": "COBBVANTH",
     "url": "/characters/cobbvanth/",
     "combat_type": 1
   },
   {
     "base_id": "BOSSK",
-    "name": "Bossk",
+    "name": "BOSSK",
     "url": "/characters/bossk/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALHUX",
-    "name": "General Hux",
+    "name": "GENERALHUX",
     "url": "/characters/generalhux/",
     "combat_type": 1
   },
   {
     "base_id": "VEERS",
-    "name": "General Veers",
+    "name": "VEERS",
     "url": "/characters/veers/",
     "combat_type": 1
   },
   {
     "base_id": "THEMANDALORIAN",
-    "name": "The Mandalorian",
+    "name": "THEMANDALORIAN",
     "url": "/characters/themandalorian/",
     "combat_type": 1
   },
   {
     "base_id": "UMBARANSTARFIGHTER",
-    "name": "Umbaran Starfighter",
+    "name": "UMBARANSTARFIGHTER",
     "url": "/ships/umbaranstarfighter/",
     "combat_type": 2
   },
   {
     "base_id": "TRENCH",
-    "name": "Admiral Trench",
+    "name": "TRENCH",
     "url": "/characters/trench/",
     "combat_type": 1
   },
   {
     "base_id": "FIRSTORDERTROOPER",
-    "name": "First Order Stormtrooper",
+    "name": "FIRSTORDERTROOPER",
     "url": "/characters/firstordertrooper/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIKNIGHTLUKE",
-    "name": "Jedi Knight Luke Skywalker",
+    "name": "JEDIKNIGHTLUKE",
     "url": "/characters/jediknightluke/",
     "combat_type": 1
   },
   {
     "base_id": "CAPTAINENOCH",
-    "name": "Captain Enoch",
+    "name": "CAPTAINENOCH",
     "url": "/characters/captainenoch/",
     "combat_type": 1
   },
   {
     "base_id": "TUSKENHUNTRESS",
-    "name": "Tusken Warrior",
+    "name": "TUSKENHUNTRESS",
     "url": "/characters/tuskenhuntress/",
     "combat_type": 1
   },
   {
     "base_id": "SEVENTHSISTER",
-    "name": "Seventh Sister",
+    "name": "SEVENTHSISTER",
     "url": "/characters/seventhsister/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHTALON",
-    "name": "Darth Talon",
+    "name": "DARTHTALON",
     "url": "/characters/darthtalon/",
     "combat_type": 1
   },
   {
     "base_id": "KRRSANTAN",
-    "name": "Krrsantan",
+    "name": "KRRSANTAN",
     "url": "/characters/krrsantan/",
     "combat_type": 1
   },
   {
     "base_id": "MARAJADE",
-    "name": "Mara Jade, The Emperor's Hand",
+    "name": "MARAJADE",
     "url": "/characters/marajade/",
     "combat_type": 1
   },
   {
     "base_id": "NIGHTSISTERZOMBIE",
-    "name": "Nightsister Zombie",
+    "name": "NIGHTSISTERZOMBIE",
     "url": "/characters/nightsisterzombie/",
     "combat_type": 1
   },
   {
     "base_id": "BAZEMALBUS",
-    "name": "Baze Malbus",
+    "name": "BAZEMALBUS",
     "url": "/characters/bazemalbus/",
     "combat_type": 1
   },
   {
     "base_id": "MILLENNIUMFALCON",
-    "name": "Han's Millennium Falcon",
+    "name": "MILLENNIUMFALCON",
     "url": "/ships/millenniumfalcon/",
     "combat_type": 2
   },
   {
     "base_id": "EMBOANDKEIBU",
-    "name": "Embo & Keibu",
+    "name": "EMBOANDKEIBU",
     "url": "/characters/emboandkeibu/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALKENOBI",
-    "name": "General Kenobi",
+    "name": "GENERALKENOBI",
     "url": "/characters/generalkenobi/",
     "combat_type": 1
   },
   {
     "base_id": "SERGEANTMELSHI",
-    "name": "Sergeant Melshi",
+    "name": "SERGEANTMELSHI",
     "url": "/characters/sergeantmelshi/",
     "combat_type": 1
   },
   {
     "base_id": "QIRA",
-    "name": "Qi'ra",
+    "name": "QIRA",
     "url": "/characters/qira/",
     "combat_type": 1
   },
   {
     "base_id": "TIEFIGHTERPILOT",
-    "name": "TIE Fighter Pilot",
+    "name": "TIEFIGHTERPILOT",
     "url": "/characters/tiefighterpilot/",
     "combat_type": 1
   },
   {
     "base_id": "BOUSHH",
-    "name": "Boushh (Leia Organa)",
+    "name": "BOUSHH",
     "url": "/characters/boushh/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALPROFUNDITY",
-    "name": "Profundity",
+    "name": "CAPITALPROFUNDITY",
     "url": "/ships/capitalprofundity/",
     "combat_type": 2
   },
   {
     "base_id": "IDENVERSIOEMPIRE",
-    "name": "Iden Versio",
+    "name": "IDENVERSIOEMPIRE",
     "url": "/characters/idenversioempire/",
     "combat_type": 1
   },
   {
     "base_id": "LORDVADER",
-    "name": "Lord Vader",
+    "name": "LORDVADER",
     "url": "/characters/lordvader/",
     "combat_type": 1
   },
   {
     "base_id": "JAWASCAVENGER",
-    "name": "Jawa Scavenger",
+    "name": "JAWASCAVENGER",
     "url": "/characters/jawascavenger/",
     "combat_type": 1
   },
   {
     "base_id": "AAYLASECURA",
-    "name": "Aayla Secura",
+    "name": "AAYLASECURA",
     "url": "/characters/aaylasecura/",
     "combat_type": 1
   },
   {
     "base_id": "XANADUBLOOD",
-    "name": "Xanadu Blood",
+    "name": "XANADUBLOOD",
     "url": "/ships/xanadublood/",
     "combat_type": 2
   },
   {
     "base_id": "DATHCHA",
-    "name": "Dathcha",
+    "name": "DATHCHA",
     "url": "/characters/dathcha/",
     "combat_type": 1
   },
   {
     "base_id": "FURYCLASSINTERCEPTOR",
-    "name": "Fury-class Interceptor",
+    "name": "FURYCLASSINTERCEPTOR",
     "url": "/ships/furyclassinterceptor/",
     "combat_type": 2
   },
   {
     "base_id": "SECONDSISTER",
-    "name": "Second Sister",
+    "name": "SECONDSISTER",
     "url": "/characters/secondsister/",
     "combat_type": 1
   },
   {
     "base_id": "QUIGGOLD",
-    "name": "Quiggold",
+    "name": "QUIGGOLD",
     "url": "/characters/quiggold/",
     "combat_type": 1
   },
   {
     "base_id": "BADBATCHTECH",
-    "name": "Tech",
+    "name": "BADBATCHTECH",
     "url": "/characters/badbatchtech/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIMASTERKENOBI",
-    "name": "Jedi Master Kenobi",
+    "name": "JEDIMASTERKENOBI",
     "url": "/characters/jedimasterkenobi/",
     "combat_type": 1
   },
   {
     "base_id": "TARONMALICOS",
-    "name": "Taron Malicos",
+    "name": "TARONMALICOS",
     "url": "/characters/taronmalicos/",
     "combat_type": 1
   },
   {
     "base_id": "IMPERIALSUPERCOMMANDO",
-    "name": "Imperial Super Commando",
+    "name": "IMPERIALSUPERCOMMANDO",
     "url": "/characters/imperialsupercommando/",
     "combat_type": 1
   },
   {
     "base_id": "BENSOLO",
-    "name": "Ben Solo",
+    "name": "BENSOLO",
     "url": "/characters/bensolo/",
     "combat_type": 1
   },
   {
     "base_id": "SLAVE1",
-    "name": "Slave I",
+    "name": "SLAVE1",
     "url": "/ships/slave1/",
     "combat_type": 2
   },
   {
     "base_id": "STRANGER",
-    "name": "The Stranger",
+    "name": "STRANGER",
     "url": "/characters/stranger/",
     "combat_type": 1
   },
   {
     "base_id": "EWOKSCOUT",
-    "name": "Ewok Scout",
+    "name": "EWOKSCOUT",
     "url": "/characters/ewokscout/",
     "combat_type": 1
   },
   {
     "base_id": "TIEDEFENDER",
-    "name": "TIE Defender",
+    "name": "TIEDEFENDER",
     "url": "/ships/tiedefender/",
     "combat_type": 2
   },
   {
     "base_id": "GUNGANPHALANX",
-    "name": "Gungan Phalanx",
+    "name": "GUNGANPHALANX",
     "url": "/characters/gunganphalanx/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALDRAVEN",
-    "name": "General Draven",
+    "name": "GENERALDRAVEN",
     "url": "/characters/generaldraven/",
     "combat_type": 1
   },
   {
     "base_id": "MOROFF",
-    "name": "Moroff",
+    "name": "MOROFF",
     "url": "/characters/moroff/",
     "combat_type": 1
   },
   {
     "base_id": "MAGMATROOPER",
-    "name": "Magmatrooper",
+    "name": "MAGMATROOPER",
     "url": "/characters/magmatrooper/",
     "combat_type": 1
   },
   {
     "base_id": "MAUL",
-    "name": "Darth Maul",
+    "name": "MAUL",
     "url": "/characters/maul/",
     "combat_type": 1
   },
   {
     "base_id": "HUYANG",
-    "name": "Huyang",
+    "name": "HUYANG",
     "url": "/characters/huyang/",
     "combat_type": 1
   },
   {
     "base_id": "MASTERQUIGON",
-    "name": "Master Qui-Gon",
+    "name": "MASTERQUIGON",
     "url": "/characters/masterquigon/",
     "combat_type": 1
   },
   {
     "base_id": "CAPTAINTARPALS",
-    "name": "Captain Tarpals",
+    "name": "CAPTAINTARPALS",
     "url": "/characters/captaintarpals/",
     "combat_type": 1
   },
   {
     "base_id": "CAPTAINSILVO",
-    "name": "Captain Silvo",
+    "name": "CAPTAINSILVO",
     "url": "/characters/captainsilvo/",
     "combat_type": 1
   },
   {
     "base_id": "POGGLETHELESSER",
-    "name": "Poggle the Lesser",
+    "name": "POGGLETHELESSER",
     "url": "/characters/pogglethelesser/",
     "combat_type": 1
   },
   {
     "base_id": "TIEDAGGER",
-    "name": "TIE Dagger",
+    "name": "TIEDAGGER",
     "url": "/ships/tiedagger/",
     "combat_type": 2
   },
   {
     "base_id": "C3POCHEWBACCA",
-    "name": "Threepio & Chewie",
+    "name": "C3POCHEWBACCA",
     "url": "/characters/c3pochewbacca/",
     "combat_type": 1
   },
   {
     "base_id": "BISTAN",
-    "name": "Bistan",
+    "name": "BISTAN",
     "url": "/characters/bistan/",
     "combat_type": 1
   },
   {
     "base_id": "XWINGRED3",
-    "name": "Biggs Darklighter's X-wing",
+    "name": "XWINGRED3",
     "url": "/ships/xwingred3/",
     "combat_type": 2
   },
   {
     "base_id": "XWINGRED2",
-    "name": "Wedge Antilles's X-wing",
+    "name": "XWINGRED2",
     "url": "/ships/xwingred2/",
     "combat_type": 2
   },
   {
     "base_id": "GEONOSIANBROODALPHA",
-    "name": "Geonosian Brood Alpha",
+    "name": "GEONOSIANBROODALPHA",
     "url": "/characters/geonosianbroodalpha/",
     "combat_type": 1
   },
   {
     "base_id": "LEIAJEDITRAINING",
-    "name": "Leia (Jedi Training)",
+    "name": "LEIAJEDITRAINING",
     "url": "/characters/leiajeditraining/",
     "combat_type": 1
   },
   {
     "base_id": "CLONESERGEANTPHASEI",
-    "name": "Clone Sergeant - Phase I",
+    "name": "CLONESERGEANTPHASEI",
     "url": "/characters/clonesergeantphasei/",
     "combat_type": 1
   },
   {
     "base_id": "RESISTANCEPILOT",
-    "name": "Resistance Pilot",
+    "name": "RESISTANCEPILOT",
     "url": "/characters/resistancepilot/",
     "combat_type": 1
   },
   {
     "base_id": "HUNTERS3",
-    "name": "Hunter (Mercenary)",
+    "name": "HUNTERS3",
     "url": "/characters/hunters3/",
     "combat_type": 1
   },
   {
     "base_id": "RAZORCREST",
-    "name": "Razor Crest",
+    "name": "RAZORCREST",
     "url": "/ships/razorcrest/",
     "combat_type": 2
   },
   {
     "base_id": "NIGHTSISTERACOLYTE",
-    "name": "Nightsister Acolyte",
+    "name": "NIGHTSISTERACOLYTE",
     "url": "/characters/nightsisteracolyte/",
     "combat_type": 1
   },
   {
     "base_id": "VISASMARR",
-    "name": "Visas Marr",
+    "name": "VISASMARR",
     "url": "/characters/visasmarr/",
     "combat_type": 1
   },
   {
     "base_id": "TEEBO",
-    "name": "Teebo",
+    "name": "TEEBO",
     "url": "/characters/teebo/",
     "combat_type": 1
   },
   {
     "base_id": "YODACHEWBACCA",
-    "name": "Yoda & Chewie",
+    "name": "YODACHEWBACCA",
     "url": "/characters/yodachewbacca/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHREVAN",
-    "name": "Darth Revan",
+    "name": "DARTHREVAN",
     "url": "/characters/darthrevan/",
     "combat_type": 1
   },
   {
     "base_id": "SITHSUPREMACYCLASS",
-    "name": "Mark VI Interceptor",
+    "name": "SITHSUPREMACYCLASS",
     "url": "/ships/sithsupremacyclass/",
     "combat_type": 2
   },
   {
     "base_id": "IG12",
-    "name": "IG-12 & Grogu",
+    "name": "IG12",
     "url": "/characters/ig12/",
     "combat_type": 1
   },
   {
     "base_id": "VEL",
-    "name": "Vel Sartha",
+    "name": "VEL",
     "url": "/characters/vel/",
     "combat_type": 1
   },
   {
     "base_id": "CHIEFCHIRPA",
-    "name": "Chief Chirpa",
+    "name": "CHIEFCHIRPA",
     "url": "/characters/chiefchirpa/",
     "combat_type": 1
   },
   {
     "base_id": "VANGUARDTEMPLEGUARD",
-    "name": "Temple Guard",
+    "name": "VANGUARDTEMPLEGUARD",
     "url": "/characters/vanguardtempleguard/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHSIDIOUS",
-    "name": "Darth Sidious",
+    "name": "DARTHSIDIOUS",
     "url": "/characters/darthsidious/",
     "combat_type": 1
   },
   {
     "base_id": "MARROK",
-    "name": "Marrok",
+    "name": "MARROK",
     "url": "/characters/marrok/",
     "combat_type": 1
   },
   {
     "base_id": "IG11",
-    "name": "IG-11",
+    "name": "IG11",
     "url": "/characters/ig11/",
     "combat_type": 1
   },
   {
     "base_id": "DROIDEKA",
-    "name": "Droideka",
+    "name": "DROIDEKA",
     "url": "/characters/droideka/",
     "combat_type": 1
   },
   {
     "base_id": "ROYALGUARD",
-    "name": "Royal Guard",
+    "name": "ROYALGUARD",
     "url": "/characters/royalguard/",
     "combat_type": 1
   },
   {
     "base_id": "PADMEAMIDALA",
-    "name": "Padm\u00e9 Amidala",
+    "name": "PADMEAMIDALA",
     "url": "/characters/padmeamidala/",
     "combat_type": 1
   },
   {
     "base_id": "SITHBOMBER",
-    "name": "B-28 Extinction-class Bomber",
+    "name": "SITHBOMBER",
     "url": "/ships/sithbomber/",
     "combat_type": 2
   },
   {
     "base_id": "DEDRAMEERO",
-    "name": "Dedra Meero",
+    "name": "DEDRAMEERO",
     "url": "/characters/dedrameero/",
     "combat_type": 1
   },
   {
     "base_id": "CHOPPERS3",
-    "name": "Chopper",
+    "name": "CHOPPERS3",
     "url": "/characters/choppers3/",
     "combat_type": 1
   },
   {
     "base_id": "K2SO",
-    "name": "K-2SO",
+    "name": "K2SO",
     "url": "/characters/k2so/",
     "combat_type": 1
   },
   {
     "base_id": "SITHTROOPER",
-    "name": "Sith Empire Trooper",
+    "name": "SITHTROOPER",
     "url": "/characters/sithtrooper/",
     "combat_type": 1
   },
   {
     "base_id": "MAULHATEFUELED",
-    "name": "Maul (Hate-Fueled)",
+    "name": "MAULHATEFUELED",
     "url": "/characters/maulhatefueled/",
     "combat_type": 1
   },
   {
     "base_id": "BAILORGANA",
-    "name": "Bail Organa",
+    "name": "BAILORGANA",
     "url": "/characters/bailorgana/",
     "combat_type": 1
   },
   {
     "base_id": "DENGAR",
-    "name": "Dengar",
+    "name": "DENGAR",
     "url": "/characters/dengar/",
     "combat_type": 1
   },
   {
     "base_id": "FULCRUMAHSOKA",
-    "name": "Ahsoka Tano (Fulcrum)",
+    "name": "FULCRUMAHSOKA",
     "url": "/characters/fulcrumahsoka/",
     "combat_type": 1
   },
   {
     "base_id": "UWINGSCARIF",
-    "name": "Bistan's U-wing",
+    "name": "UWINGSCARIF",
     "url": "/ships/uwingscarif/",
     "combat_type": 2
   },
   {
     "base_id": "FOSITHTROOPER",
-    "name": "Sith Trooper",
+    "name": "FOSITHTROOPER",
     "url": "/characters/fosithtrooper/",
     "combat_type": 1
   },
   {
     "base_id": "KIX",
-    "name": "Kix",
+    "name": "KIX",
     "url": "/characters/kix/",
     "combat_type": 1
   },
   {
     "base_id": "SHINHATI",
-    "name": "Shin Hati",
+    "name": "SHINHATI",
     "url": "/characters/shinhati/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHTRAYA",
-    "name": "Darth Traya",
+    "name": "DARTHTRAYA",
     "url": "/characters/darthtraya/",
     "combat_type": 1
   },
   {
     "base_id": "CADBANE",
-    "name": "Cad Bane",
+    "name": "CADBANE",
     "url": "/characters/cadbane/",
     "combat_type": 1
   },
   {
     "base_id": "RESISTANCETROOPER",
-    "name": "Resistance Trooper",
+    "name": "RESISTANCETROOPER",
     "url": "/characters/resistancetrooper/",
     "combat_type": 1
   },
   {
     "base_id": "BISHOP",
-    "name": "Colonel Ward",
+    "name": "BISHOP",
     "url": "/characters/bishop/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALLEVIATHAN",
-    "name": "Leviathan",
+    "name": "CAPITALLEVIATHAN",
     "url": "/ships/capitalleviathan/",
     "combat_type": 2
   },
   {
     "base_id": "PHASMA",
-    "name": "Captain Phasma",
+    "name": "PHASMA",
     "url": "/characters/phasma/",
     "combat_type": 1
   },
   {
     "base_id": "LUTHENRAEL",
-    "name": "Luthen Rael",
+    "name": "LUTHENRAEL",
     "url": "/characters/luthenrael/",
     "combat_type": 1
   },
   {
     "base_id": "CROSSHAIRS3",
-    "name": "Crosshair (Scarred)",
+    "name": "CROSSHAIRS3",
     "url": "/characters/crosshairs3/",
     "combat_type": 1
   },
   {
     "base_id": "TIEFIGHTERIMPERIAL",
-    "name": "Imperial TIE Fighter",
+    "name": "TIEFIGHTERIMPERIAL",
     "url": "/ships/tiefighterimperial/",
     "combat_type": 2
   },
   {
     "base_id": "HOTHREBELSCOUT",
-    "name": "Hoth Rebel Scout",
+    "name": "HOTHREBELSCOUT",
     "url": "/characters/hothrebelscout/",
     "combat_type": 1
   },
   {
     "base_id": "GREATMOTHERS",
-    "name": "Great Mothers",
+    "name": "GREATMOTHERS",
     "url": "/characters/greatmothers/",
     "combat_type": 1
   },
   {
     "base_id": "STORMTROOPERCONCEPT",
-    "name": "Stormtrooper (Concept)",
+    "name": "STORMTROOPERCONCEPT",
     "url": "/characters/stormtrooperconcept/",
     "combat_type": 1
   },
   {
     "base_id": "ASAJVENTRESS",
-    "name": "Asajj Ventress",
+    "name": "ASAJVENTRESS",
     "url": "/characters/asajventress/",
     "combat_type": 1
   },
   {
     "base_id": "AURRA_SING",
-    "name": "Aurra Sing",
+    "name": "AURRA_SING",
     "url": "/characters/aurra_sing/",
     "combat_type": 1
   },
   {
     "base_id": "TIESILENCER",
-    "name": "TIE Silencer",
+    "name": "TIESILENCER",
     "url": "/ships/tiesilencer/",
     "combat_type": 2
   },
   {
     "base_id": "FIFTHBROTHER",
-    "name": "Fifth Brother",
+    "name": "FIFTHBROTHER",
     "url": "/characters/fifthbrother/",
     "combat_type": 1
   },
   {
     "base_id": "CASSIANUNDERCOVER",
-    "name": "Cassian Andor (Undercover)",
+    "name": "CASSIANUNDERCOVER",
     "url": "/characters/cassianundercover/",
     "combat_type": 1
   },
   {
     "base_id": "VANE",
-    "name": "Vane",
+    "name": "VANE",
     "url": "/characters/vane/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALSYNDULLA",
-    "name": "General Syndulla",
+    "name": "GENERALSYNDULLA",
     "url": "/characters/generalsyndulla/",
     "combat_type": 1
   },
   {
     "base_id": "SAWGERRERA",
-    "name": "Saw Gerrera",
+    "name": "SAWGERRERA",
     "url": "/characters/sawgerrera/",
     "combat_type": 1
   },
   {
     "base_id": "IMPERIALPROBEDROID",
-    "name": "Imperial Probe Droid",
+    "name": "IMPERIALPROBEDROID",
     "url": "/characters/imperialprobedroid/",
     "combat_type": 1
   },
   {
     "base_id": "FINN",
-    "name": "Finn",
+    "name": "FINN",
     "url": "/characters/finn/",
     "combat_type": 1
   },
   {
     "base_id": "TARFFUL",
-    "name": "Tarfful",
+    "name": "TARFFUL",
     "url": "/characters/tarfful/",
     "combat_type": 1
   },
   {
     "base_id": "DASHRENDAR",
-    "name": "Dash Rendar",
+    "name": "DASHRENDAR",
     "url": "/characters/dashrendar/",
     "combat_type": 1
   },
   {
     "base_id": "HOTHLEIA",
-    "name": "Rebel Officer Leia Organa",
+    "name": "HOTHLEIA",
     "url": "/characters/hothleia/",
     "combat_type": 1
   },
   {
     "base_id": "VADER",
-    "name": "Darth Vader",
+    "name": "VADER",
     "url": "/characters/vader/",
     "combat_type": 1
   },
   {
     "base_id": "RACCOON",
-    "name": "Rotta the Hutt",
+    "name": "RACCOON",
     "url": "/characters/raccoon/",
     "combat_type": 1
   },
   {
     "base_id": "STORMTROOPERLUKE",
-    "name": "Stormtrooper Luke",
+    "name": "STORMTROOPERLUKE",
     "url": "/characters/stormtrooperluke/",
     "combat_type": 1
   },
   {
     "base_id": "NUTEGUNRAY",
-    "name": "Nute Gunray",
+    "name": "NUTEGUNRAY",
     "url": "/characters/nutegunray/",
     "combat_type": 1
   },
   {
     "base_id": "TIEREAPER",
-    "name": "TIE Reaper",
+    "name": "TIEREAPER",
     "url": "/ships/tiereaper/",
     "combat_type": 2
   },
   {
     "base_id": "COMMANDSHUTTLE",
-    "name": "Kylo Ren's Command Shuttle",
+    "name": "COMMANDSHUTTLE",
     "url": "/ships/commandshuttle/",
     "combat_type": 2
   },
   {
     "base_id": "EIGHTHBROTHER",
-    "name": "Eighth Brother",
+    "name": "EIGHTHBROTHER",
     "url": "/characters/eighthbrother/",
     "combat_type": 1
   },
   {
     "base_id": "APPO",
-    "name": "CC-1119 \"Appo\"",
+    "name": "APPO",
     "url": "/characters/appo/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHBANE",
-    "name": "Darth Bane",
+    "name": "DARTHBANE",
     "url": "/characters/darthbane/",
     "combat_type": 1
   },
   {
     "base_id": "COUNTDOOKU",
-    "name": "Count Dooku",
+    "name": "COUNTDOOKU",
     "url": "/characters/countdooku/",
     "combat_type": 1
   },
   {
     "base_id": "BODHIROOK",
-    "name": "Bodhi Rook",
+    "name": "BODHIROOK",
     "url": "/characters/bodhirook/",
     "combat_type": 1
   },
   {
     "base_id": "TUSKENRAIDER",
-    "name": "Tusken Raider",
+    "name": "TUSKENRAIDER",
     "url": "/characters/tuskenraider/",
     "combat_type": 1
   },
   {
     "base_id": "PHANTOM2",
-    "name": "Phantom II",
+    "name": "PHANTOM2",
     "url": "/ships/phantom2/",
     "combat_type": 2
   },
   {
     "base_id": "ASAJJDARKDISCIPLE",
-    "name": "Asajj Ventress (Dark Disciple)",
+    "name": "ASAJJDARKDISCIPLE",
     "url": "/characters/asajjdarkdisciple/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIKNIGHTGUARDIAN",
-    "name": "Jedi Knight Guardian",
+    "name": "JEDIKNIGHTGUARDIAN",
     "url": "/characters/jediknightguardian/",
     "combat_type": 1
   },
   {
     "base_id": "VADERDUELSEND",
-    "name": "Darth Vader (Duel's End)",
+    "name": "VADERDUELSEND",
     "url": "/characters/vaderduelsend/",
     "combat_type": 1
   },
   {
     "base_id": "PAZVIZSLA",
-    "name": "Paz Vizsla",
+    "name": "PAZVIZSLA",
     "url": "/characters/pazvizsla/",
     "combat_type": 1
   },
   {
     "base_id": "KYLORENUNMASKED",
-    "name": "Kylo Ren (Unmasked)",
+    "name": "KYLORENUNMASKED",
     "url": "/characters/kylorenunmasked/",
     "combat_type": 1
   },
   {
     "base_id": "KYLOREN",
-    "name": "Kylo Ren",
+    "name": "KYLOREN",
     "url": "/characters/kyloren/",
     "combat_type": 1
   },
   {
     "base_id": "JEDISTARFIGHTERAHSOKATANO",
-    "name": "Ahsoka Tano's Jedi Starfighter",
+    "name": "JEDISTARFIGHTERAHSOKATANO",
     "url": "/ships/jedistarfighterahsokatano/",
     "combat_type": 2
   },
   {
     "base_id": "NINTHSISTER",
-    "name": "Ninth Sister",
+    "name": "NINTHSISTER",
     "url": "/characters/ninthsister/",
     "combat_type": 1
   },
   {
     "base_id": "HUMANTHUG",
-    "name": "Mob Enforcer",
+    "name": "HUMANTHUG",
     "url": "/characters/humanthug/",
     "combat_type": 1
   },
   {
     "base_id": "STORMTROOPERHAN",
-    "name": "Stormtrooper Han",
+    "name": "STORMTROOPERHAN",
     "url": "/characters/stormtrooperhan/",
     "combat_type": 1
   },
   {
     "base_id": "WRECKERS3",
-    "name": "Wrecker (Mercenary)",
+    "name": "WRECKERS3",
     "url": "/characters/wreckers3/",
     "combat_type": 1
   },
   {
     "base_id": "YOUNGCHEWBACCA",
-    "name": "Vandor Chewbacca",
+    "name": "YOUNGCHEWBACCA",
     "url": "/characters/youngchewbacca/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALMONCALAMARICRUISER",
-    "name": "Home One",
+    "name": "CAPITALMONCALAMARICRUISER",
     "url": "/ships/capitalmoncalamaricruiser/",
     "combat_type": 2
   },
@@ -1891,643 +1891,643 @@
   },
   {
     "base_id": "ADMIRALPIETT",
-    "name": "Admiral Piett",
+    "name": "ADMIRALPIETT",
     "url": "/characters/admiralpiett/",
     "combat_type": 1
   },
   {
     "base_id": "GLHONDO",
-    "name": "Pirate King Hondo Ohnaka",
+    "name": "GLHONDO",
     "url": "/characters/glhondo/",
     "combat_type": 1
   },
   {
     "base_id": "TIEFIGHTERFOSF",
-    "name": "First Order SF TIE Fighter",
+    "name": "TIEFIGHTERFOSF",
     "url": "/ships/tiefighterfosf/",
     "combat_type": 2
   },
   {
     "base_id": "RANGERZEB",
-    "name": "Zeb Orrelios (New Republic Pilot)",
+    "name": "RANGERZEB",
     "url": "/characters/rangerzeb/",
     "combat_type": 1
   },
   {
     "base_id": "KANANJARRUSS3",
-    "name": "Kanan Jarrus",
+    "name": "KANANJARRUSS3",
     "url": "/characters/kananjarruss3/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALMERRICK",
-    "name": "General Merrick",
+    "name": "GENERALMERRICK",
     "url": "/characters/generalmerrick/",
     "combat_type": 1
   },
   {
     "base_id": "SITHASSASSIN",
-    "name": "Sith Assassin",
+    "name": "SITHASSASSIN",
     "url": "/characters/sithassassin/",
     "combat_type": 1
   },
   {
     "base_id": "JANGOFETT",
-    "name": "Jango Fett",
+    "name": "JANGOFETT",
     "url": "/characters/jangofett/",
     "combat_type": 1
   },
   {
     "base_id": "IMAGUNDI",
-    "name": "Ima-Gun Di",
+    "name": "IMAGUNDI",
     "url": "/characters/imagundi/",
     "combat_type": 1
   },
   {
     "base_id": "KITFISTO",
-    "name": "Kit Fisto",
+    "name": "KITFISTO",
     "url": "/characters/kitfisto/",
     "combat_type": 1
   },
   {
     "base_id": "TALIA",
-    "name": "Talia",
+    "name": "TALIA",
     "url": "/characters/talia/",
     "combat_type": 1
   },
   {
     "base_id": "BATCHERS3",
-    "name": "Batcher",
+    "name": "BATCHERS3",
     "url": "/characters/batchers3/",
     "combat_type": 1
   },
   {
     "base_id": "GRANDMASTERLUKE",
-    "name": "Jedi Master Luke Skywalker",
+    "name": "GRANDMASTERLUKE",
     "url": "/characters/grandmasterluke/",
     "combat_type": 1
   },
   {
     "base_id": "THIRDSISTER",
-    "name": "Third Sister",
+    "name": "THIRDSISTER",
     "url": "/characters/thirdsister/",
     "combat_type": 1
   },
   {
     "base_id": "BOSSNASS",
-    "name": "Boss Nass",
+    "name": "BOSSNASS",
     "url": "/characters/bossnass/",
     "combat_type": 1
   },
   {
     "base_id": "MAULS7",
-    "name": "Maul",
+    "name": "MAULS7",
     "url": "/characters/mauls7/",
     "combat_type": 1
   },
   {
     "base_id": "KUIIL",
-    "name": "Kuiil",
+    "name": "KUIIL",
     "url": "/characters/kuiil/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIMASTERMACEWINDU",
-    "name": "Jedi Master Mace Windu",
+    "name": "JEDIMASTERMACEWINDU",
     "url": "/characters/jedimastermacewindu/",
     "combat_type": 1
   },
   {
     "base_id": "EMPERORPALPATINE",
-    "name": "Emperor Palpatine",
+    "name": "EMPERORPALPATINE",
     "url": "/characters/emperorpalpatine/",
     "combat_type": 1
   },
   {
     "base_id": "VULTUREDROID",
-    "name": "Vulture Droid",
+    "name": "VULTUREDROID",
     "url": "/ships/vulturedroid/",
     "combat_type": 2
   },
   {
     "base_id": "EETHKOTH",
-    "name": "Eeth Koth",
+    "name": "EETHKOTH",
     "url": "/characters/eethkoth/",
     "combat_type": 1
   },
   {
     "base_id": "THERONIN",
-    "name": "The Ronin",
+    "name": "THERONIN",
     "url": "/characters/theronin/",
     "combat_type": 1
   },
   {
     "base_id": "NIGHTTROOPER",
-    "name": "Night Trooper",
+    "name": "NIGHTTROOPER",
     "url": "/characters/nighttrooper/",
     "combat_type": 1
   },
   {
     "base_id": "KIADIMUNDI",
-    "name": "Ki-Adi-Mundi",
+    "name": "KIADIMUNDI",
     "url": "/characters/kiadimundi/",
     "combat_type": 1
   },
   {
     "base_id": "CASSIANANDOR",
-    "name": "Cassian Andor",
+    "name": "CASSIANANDOR",
     "url": "/characters/cassianandor/",
     "combat_type": 1
   },
   {
     "base_id": "SATELESHAN",
-    "name": "Satele Shan",
+    "name": "SATELESHAN",
     "url": "/characters/sateleshan/",
     "combat_type": 1
   },
   {
     "base_id": "T3_M4",
-    "name": "T3-M4",
+    "name": "T3_M4",
     "url": "/characters/t3_m4/",
     "combat_type": 1
   },
   {
     "base_id": "WEDGEANTILLES",
-    "name": "Wedge Antilles",
+    "name": "WEDGEANTILLES",
     "url": "/characters/wedgeantilles/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIKNIGHTREVAN",
-    "name": "Jedi Knight Revan",
+    "name": "JEDIKNIGHTREVAN",
     "url": "/characters/jediknightrevan/",
     "combat_type": 1
   },
   {
     "base_id": "SHORETROOPER",
-    "name": "Shoretrooper",
+    "name": "SHORETROOPER",
     "url": "/characters/shoretrooper/",
     "combat_type": 1
   },
   {
     "base_id": "PRINCESSKNEESAA",
-    "name": "Princess Kneesaa",
+    "name": "PRINCESSKNEESAA",
     "url": "/characters/princesskneesaa/",
     "combat_type": 1
   },
   {
     "base_id": "CAPTAINDROGAN",
-    "name": "Captain Drogan",
+    "name": "CAPTAINDROGAN",
     "url": "/characters/captaindrogan/",
     "combat_type": 1
   },
   {
     "base_id": "DARTHSION",
-    "name": "Darth Sion",
+    "name": "DARTHSION",
     "url": "/characters/darthsion/",
     "combat_type": 1
   },
   {
     "base_id": "ADMIRALRADDUS",
-    "name": "Admiral Raddus",
+    "name": "ADMIRALRADDUS",
     "url": "/characters/admiralraddus/",
     "combat_type": 1
   },
   {
     "base_id": "MARAUDER",
-    "name": "Marauder",
+    "name": "MARAUDER",
     "url": "/ships/marauder/",
     "combat_type": 2
   },
   {
     "base_id": "SITHINFILTRATOR",
-    "name": "Scimitar",
+    "name": "SITHINFILTRATOR",
     "url": "/ships/sithinfiltrator/",
     "combat_type": 2
   },
   {
     "base_id": "EZRABRIDGERS3",
-    "name": "Ezra Bridger",
+    "name": "EZRABRIDGERS3",
     "url": "/characters/ezrabridgers3/",
     "combat_type": 1
   },
   {
     "base_id": "SANASTARROS",
-    "name": "Sana Starros",
+    "name": "SANASTARROS",
     "url": "/characters/sanastarros/",
     "combat_type": 1
   },
   {
     "base_id": "REYJEDITRAINING",
-    "name": "Rey (Jedi Training)",
+    "name": "REYJEDITRAINING",
     "url": "/characters/reyjeditraining/",
     "combat_type": 1
   },
   {
     "base_id": "LUKESTARKILLER",
-    "name": "Starkiller (Luke Concept)",
+    "name": "LUKESTARKILLER",
     "url": "/characters/lukestarkiller/",
     "combat_type": 1
   },
   {
     "base_id": "XWINGBLACKONE",
-    "name": "Poe Dameron's X-wing",
+    "name": "XWINGBLACKONE",
     "url": "/ships/xwingblackone/",
     "combat_type": 2
   },
   {
     "base_id": "HERMITYODA",
-    "name": "Hermit Yoda",
+    "name": "HERMITYODA",
     "url": "/characters/hermityoda/",
     "combat_type": 1
   },
   {
     "base_id": "CHIEFNEBIT",
-    "name": "Chief Nebit",
+    "name": "CHIEFNEBIT",
     "url": "/characters/chiefnebit/",
     "combat_type": 1
   },
   {
     "base_id": "C3POLEGENDARY",
-    "name": "C-3PO",
+    "name": "C3POLEGENDARY",
     "url": "/characters/c3polegendary/",
     "combat_type": 1
   },
   {
     "base_id": "PRINCESSLEIA",
-    "name": "Princess Leia",
+    "name": "PRINCESSLEIA",
     "url": "/characters/princessleia/",
     "combat_type": 1
   },
   {
     "base_id": "BASTILASHAN",
-    "name": "Bastila Shan",
+    "name": "BASTILASHAN",
     "url": "/characters/bastilashan/",
     "combat_type": 1
   },
   {
     "base_id": "WAMPA",
-    "name": "Wampa",
+    "name": "WAMPA",
     "url": "/characters/wampa/",
     "combat_type": 1
   },
   {
     "base_id": "SHAAKTI",
-    "name": "Shaak Ti",
+    "name": "SHAAKTI",
     "url": "/characters/shaakti/",
     "combat_type": 1
   },
   {
     "base_id": "HOTHHAN",
-    "name": "Captain Han Solo",
+    "name": "HOTHHAN",
     "url": "/characters/hothhan/",
     "combat_type": 1
   },
   {
     "base_id": "CT5555",
-    "name": "CT-5555 \"Fives\"",
+    "name": "CT5555",
     "url": "/characters/ct5555/",
     "combat_type": 1
   },
   {
     "base_id": "FIRSTORDEREXECUTIONER",
-    "name": "First Order Executioner",
+    "name": "FIRSTORDEREXECUTIONER",
     "url": "/characters/firstorderexecutioner/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALJEDICRUISER",
-    "name": "Endurance",
+    "name": "CAPITALJEDICRUISER",
     "url": "/ships/capitaljedicruiser/",
     "combat_type": 2
   },
   {
     "base_id": "LUKESKYWALKER",
-    "name": "Luke Skywalker (Farmboy)",
+    "name": "LUKESKYWALKER",
     "url": "/characters/lukeskywalker/",
     "combat_type": 1
   },
   {
     "base_id": "SCOUTTROOPER_V3",
-    "name": "Scout Trooper",
+    "name": "SCOUTTROOPER_V3",
     "url": "/characters/scouttrooper_v3/",
     "combat_type": 1
   },
   {
     "base_id": "GOPHERANTS",
-    "name": "Grogu & Anzellans",
+    "name": "GOPHERANTS",
     "url": "/characters/gopherants/",
     "combat_type": 1
   },
   {
     "base_id": "CT210408",
-    "name": "CT-21-0408 \"Echo\"",
+    "name": "CT210408",
     "url": "/characters/ct210408/",
     "combat_type": 1
   },
   {
     "base_id": "BADBATCHOMEGA",
-    "name": "Omega",
+    "name": "BADBATCHOMEGA",
     "url": "/characters/badbatchomega/",
     "combat_type": 1
   },
   {
     "base_id": "IG88",
-    "name": "IG-88",
+    "name": "IG88",
     "url": "/characters/ig88/",
     "combat_type": 1
   },
   {
     "base_id": "BASTILASHANDARK",
-    "name": "Bastila Shan (Fallen)",
+    "name": "BASTILASHANDARK",
     "url": "/characters/bastilashandark/",
     "combat_type": 1
   },
   {
     "base_id": "RANGETROOPER",
-    "name": "Range Trooper",
+    "name": "RANGETROOPER",
     "url": "/characters/rangetrooper/",
     "combat_type": 1
   },
   {
     "base_id": "CHIRRUTIMWE",
-    "name": "Chirrut \u00cemwe",
+    "name": "CHIRRUTIMWE",
     "url": "/characters/chirrutimwe/",
     "combat_type": 1
   },
   {
     "base_id": "ENFYSNEST",
-    "name": "Enfys Nest",
+    "name": "ENFYSNEST",
     "url": "/characters/enfysnest/",
     "combat_type": 1
   },
   {
     "base_id": "CEREJUNDA",
-    "name": "Cere Junda",
+    "name": "CEREJUNDA",
     "url": "/characters/cerejunda/",
     "combat_type": 1
   },
   {
     "base_id": "GHOST",
-    "name": "Ghost",
+    "name": "GHOST",
     "url": "/ships/ghost/",
     "combat_type": 2
   },
   {
     "base_id": "GLMANDOGROGU",
-    "name": "The Mandalorian and Grogu",
+    "name": "GLMANDOGROGU",
     "url": "/characters/glmandogrogu/",
     "combat_type": 1
   },
   {
     "base_id": "IG86SENTINELDROID",
-    "name": "IG-86 Sentinel Droid",
+    "name": "IG86SENTINELDROID",
     "url": "/characters/ig86sentineldroid/",
     "combat_type": 1
   },
   {
     "base_id": "SUNFAC",
-    "name": "Sun Fac",
+    "name": "SUNFAC",
     "url": "/characters/sunfac/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALRADDUS",
-    "name": "Raddus",
+    "name": "CAPITALRADDUS",
     "url": "/ships/capitalraddus/",
     "combat_type": 2
   },
   {
     "base_id": "SAVAGEOPRESS",
-    "name": "Savage Opress",
+    "name": "SAVAGEOPRESS",
     "url": "/characters/savageopress/",
     "combat_type": 1
   },
   {
     "base_id": "GARSAXON",
-    "name": "Gar Saxon",
+    "name": "GARSAXON",
     "url": "/characters/garsaxon/",
     "combat_type": 1
   },
   {
     "base_id": "JEDISTARFIGHTERANAKIN",
-    "name": "Anakin's Eta-2 Starfighter",
+    "name": "JEDISTARFIGHTERANAKIN",
     "url": "/ships/jedistarfighteranakin/",
     "combat_type": 2
   },
   {
     "base_id": "MANDALORBOKATAN",
-    "name": "Bo-Katan (Mand'alor)",
+    "name": "MANDALORBOKATAN",
     "url": "/characters/mandalorbokatan/",
     "combat_type": 1
   },
   {
     "base_id": "GRANDMOFFTARKIN",
-    "name": "Grand Moff Tarkin",
+    "name": "GRANDMOFFTARKIN",
     "url": "/characters/grandmofftarkin/",
     "combat_type": 1
   },
   {
     "base_id": "REMNANTSNOWCOMMANDER",
-    "name": "Snowtrooper Commander",
+    "name": "REMNANTSNOWCOMMANDER",
     "url": "/characters/remnantsnowcommander/",
     "combat_type": 1
   },
   {
     "base_id": "JYNERSOUNDERCOVER",
-    "name": "Jyn Erso (Undercover)",
+    "name": "JYNERSOUNDERCOVER",
     "url": "/characters/jynersoundercover/",
     "combat_type": 1
   },
   {
     "base_id": "REY",
-    "name": "Rey (Scavenger)",
+    "name": "REY",
     "url": "/characters/rey/",
     "combat_type": 1
   },
   {
     "base_id": "CINTA",
-    "name": "Cinta Kaz",
+    "name": "CINTA",
     "url": "/characters/cinta/",
     "combat_type": 1
   },
   {
     "base_id": "SMUGGLERCHEWBACCA",
-    "name": "Veteran Smuggler Chewbacca",
+    "name": "SMUGGLERCHEWBACCA",
     "url": "/characters/smugglerchewbacca/",
     "combat_type": 1
   },
   {
     "base_id": "IG2000",
-    "name": "IG-2000",
+    "name": "IG2000",
     "url": "/ships/ig2000/",
     "combat_type": 2
   },
   {
     "base_id": "TIEADVANCED",
-    "name": "TIE Advanced x1",
+    "name": "TIEADVANCED",
     "url": "/ships/tieadvanced/",
     "combat_type": 2
   },
   {
     "base_id": "FENNECSHAND",
-    "name": "Fennec Shand",
+    "name": "FENNECSHAND",
     "url": "/characters/fennecshand/",
     "combat_type": 1
   },
   {
     "base_id": "HYENABOMBER",
-    "name": "Hyena Bomber",
+    "name": "HYENABOMBER",
     "url": "/ships/hyenabomber/",
     "combat_type": 2
   },
   {
     "base_id": "CAPITALSTARDESTROYER",
-    "name": "Executrix",
+    "name": "CAPITALSTARDESTROYER",
     "url": "/ships/capitalstardestroyer/",
     "combat_type": 2
   },
   {
     "base_id": "GEONOSIANSOLDIER",
-    "name": "Geonosian Soldier",
+    "name": "GEONOSIANSOLDIER",
     "url": "/characters/geonosiansoldier/",
     "combat_type": 1
   },
   {
     "base_id": "DAKA",
-    "name": "Old Daka",
+    "name": "DAKA",
     "url": "/characters/daka/",
     "combat_type": 1
   },
   {
     "base_id": "PAO",
-    "name": "Pao",
+    "name": "PAO",
     "url": "/characters/pao/",
     "combat_type": 1
   },
   {
     "base_id": "B1BATTLEDROIDV2",
-    "name": "B1 Battle Droid",
+    "name": "B1BATTLEDROIDV2",
     "url": "/characters/b1battledroidv2/",
     "combat_type": 1
   },
   {
     "base_id": "ADELPHIRANGER",
-    "name": "Adelphi Ranger",
+    "name": "ADELPHIRANGER",
     "url": "/characters/adelphiranger/",
     "combat_type": 1
   },
   {
     "base_id": "JOCASTANU",
-    "name": "Jocasta Nu",
+    "name": "JOCASTANU",
     "url": "/characters/jocastanu/",
     "combat_type": 1
   },
   {
     "base_id": "ADMINISTRATORLANDO",
-    "name": "Lando Calrissian",
+    "name": "ADMINISTRATORLANDO",
     "url": "/characters/administratorlando/",
     "combat_type": 1
   },
   {
     "base_id": "JARJARBINKS",
-    "name": "Jar Jar Binks",
+    "name": "JARJARBINKS",
     "url": "/characters/jarjarbinks/",
     "combat_type": 1
   },
   {
     "base_id": "ROGUEONESHIP",
-    "name": "Rogue One",
+    "name": "ROGUEONESHIP",
     "url": "/ships/rogueoneship/",
     "combat_type": 2
   },
   {
     "base_id": "PAPLOO",
-    "name": "Paploo",
+    "name": "PAPLOO",
     "url": "/characters/paploo/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIKNIGHTCAL",
-    "name": "Jedi Knight Cal Kestis",
+    "name": "JEDIKNIGHTCAL",
     "url": "/characters/jediknightcal/",
     "combat_type": 1
   },
   {
     "base_id": "SITHMARAUDER",
-    "name": "Sith Marauder",
+    "name": "SITHMARAUDER",
     "url": "/characters/sithmarauder/",
     "combat_type": 1
   },
   {
     "base_id": "B2SUPERBATTLEDROID",
-    "name": "B2 Super Battle Droid",
+    "name": "B2SUPERBATTLEDROID",
     "url": "/characters/b2superbattledroid/",
     "combat_type": 1
   },
   {
     "base_id": "SABINEWRENS3",
-    "name": "Sabine Wren",
+    "name": "SABINEWRENS3",
     "url": "/characters/sabinewrens3/",
     "combat_type": 1
   },
   {
     "base_id": "JEDIKNIGHTCONSULAR",
-    "name": "Jedi Consular",
+    "name": "JEDIKNIGHTCONSULAR",
     "url": "/characters/jediknightconsular/",
     "combat_type": 1
   },
   {
     "base_id": "THEMANDALORIANBESKARARMOR",
-    "name": "The Mandalorian (Beskar Armor)",
+    "name": "THEMANDALORIANBESKARARMOR",
     "url": "/characters/themandalorianbeskararmor/",
     "combat_type": 1
   },
   {
     "base_id": "TIEINTERCEPTOR",
-    "name": "TIE/IN Interceptor Prototype",
+    "name": "TIEINTERCEPTOR",
     "url": "/ships/tieinterceptor/",
     "combat_type": 2
   },
   {
     "base_id": "GAMORREANGUARD",
-    "name": "Gamorrean Guard",
+    "name": "GAMORREANGUARD",
     "url": "/characters/gamorreanguard/",
     "combat_type": 1
   },
   {
     "base_id": "CAPTAINREX",
-    "name": "Captain Rex",
+    "name": "CAPTAINREX",
     "url": "/characters/captainrex/",
     "combat_type": 1
   },
   {
     "base_id": "GENERALSKYWALKER",
-    "name": "General Skywalker",
+    "name": "GENERALSKYWALKER",
     "url": "/characters/generalskywalker/",
     "combat_type": 1
   },
   {
     "base_id": "BOKATAN",
-    "name": "Bo-Katan Kryze",
+    "name": "BOKATAN",
     "url": "/characters/bokatan/",
     "combat_type": 1
   },
   {
     "base_id": "CAPITALFINALIZER",
-    "name": "Finalizer",
+    "name": "CAPITALFINALIZER",
     "url": "/ships/capitalfinalizer/",
     "combat_type": 2
   },
   {
     "base_id": "R2D2_LEGENDARY",
-    "name": "R2-D2",
+    "name": "R2D2_LEGENDARY",
     "url": "/characters/r2d2_legendary/",
     "combat_type": 1
   },
   {
     "base_id": "BIBFORTUNA",
-    "name": "Bib Fortuna",
+    "name": "BIBFORTUNA",
     "url": "/characters/bibfortuna/",
     "combat_type": 1
   }
